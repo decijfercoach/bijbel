@@ -22,8 +22,8 @@
 @font-face{font-family:'Outfit';src:url('../fonts/outfit-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:'Outfit';src:url('../fonts/outfit-800.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
 :root{
-  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#9a2344;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--sky-zacht:#eef1fa;--midnight-donker:#4a5a8f;--roze-donker:#c81f73;
-  --ink:#2b1d22;--muted:#6f565d;--line:#f1dccd;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
+  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#e72687;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--sky-zacht:#fef0e6;--midnight-donker:#bb2d53;--roze-donker:#bb2d53;
+  --ink:#2b1d22;--muted:#6f565d;--line:#fac196;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--creme);color:var(--ink);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.55;font-weight:400}
@@ -32,9 +32,9 @@ b,strong{font-weight:700}
 a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--lila);outline-offset:2px}
 .terug{display:inline-block;color:var(--bordeaux);font-weight:600;font-size:14.5px;text-decoration:none;margin:0 0 12px;padding:4px 0}
 .terug:hover{text-decoration:underline}
-.hero{background:linear-gradient(180deg,var(--lila-licht) 0%,#dcc3c8 55%,var(--perzik) 100%);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
+.hero{background:var(--perzik);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
 .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bordeaux);font-weight:700;margin:0 0 10px}
-h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--bordeaux);margin:0 0 12px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--ink);margin:0 0 12px}
 .hero-note{margin:14px 0 0;font-size:13.5px;font-weight:600;color:var(--bordeaux)}
 .intro{margin:0;font-size:16.5px}
 .card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:24px 22px;margin-bottom:18px}
@@ -45,9 +45,9 @@ label.lbl{display:block;font-weight:600;font-size:15px;margin:0 0 7px}
 .hint{font-size:13.5px;color:var(--muted);margin-top:6px}
 .fout{font-size:13.5px;color:var(--bordeaux);font-weight:700;margin-top:6px}
 .fout:empty{display:none}
-select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fffaf6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
+select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fef0e6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
 select:focus,input[type=text]:focus{border-color:var(--lila);box-shadow:0 0 0 3px rgba(147,163,212,.25)}
-input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
+input[aria-invalid=true]{border-color:var(--bordeaux);background:#fef0e6}
 .money{position:relative}
 .money span{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
 .money input{padding-left:30px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
@@ -58,7 +58,7 @@ input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
 .btn{display:inline-flex;align-items:center;gap:6px;background:var(--bordeaux);color:var(--creme);border:0;border-radius:999px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;transition:background .15s;min-height:44px}
 .btn:hover{background:var(--bordeaux-donker)}
 .btn.ghost{background:transparent;color:var(--bordeaux);border:1.5px solid var(--bordeaux)}
-.btn.ghost:hover{background:#fff1f4}
+.btn.ghost:hover{background:#fef0e6}
 .btn.licht{background:var(--creme);color:var(--bordeaux)}
 .btn.licht:hover{background:#fff}
 .knoppen{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
@@ -147,7 +147,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
 .kpis .kpi:nth-child(3n){background:var(--roze);color:#fff}
 .kpis .kpi:nth-child(3n+1) .k,.kpis .kpi:nth-child(3n+2) .k,.kpis .kpi:nth-child(3n+1) .w,.kpis .kpi:nth-child(3n+2) .w{color:var(--ink);opacity:.8}
 .kpis .kpi:nth-child(3n) .k,.kpis .kpi:nth-child(3n) .w{color:#fff;opacity:.9}
-.keuze label:has(input:checked){border-color:var(--roze);background:#fdeef6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
+.keuze label:has(input:checked){border-color:var(--roze);background:#fef0e6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
 input[type=radio],input[type=checkbox]{accent-color:var(--roze)}
 .advies{border-left:6px solid var(--roze)}
 details.uitleg:nth-of-type(3n+2){border-left-color:var(--roze)}
@@ -223,7 +223,7 @@ details.uitleg:nth-of-type(3n){border-left-color:var(--lila-licht)}
     <div class="field">
       <label class="lbl" for="meub">Huur voor meubels, per maand (niet verplicht)</label>
       <div class="money"><span aria-hidden="true">€</span><input type="text" id="meub" inputmode="decimal" placeholder="0" autocomplete="off" aria-describedby="meub-hint meub-fout"></div>
-      <div class="hint" id="meub-hint">Enkel als je eigen meubels mee verhuurt en dat apart in het contract staat, met een lijst van de meubels.</div>
+      <div class="hint" id="meub-hint">Enkel als je eigen meubels mee verhuurt en dat apart in het contract staat, met een lijst van de meubels. Je vennootschap houdt op die huur roerende voorheffing in.</div>
       <div class="fout" id="meub-fout"></div>
     </div>
     <div class="field">
@@ -238,10 +238,15 @@ details.uitleg:nth-of-type(3n){border-left-color:var(--lila-licht)}
     <h2 id="h-bel">Jouw belastingen</h2>
     <div class="two">
       <div class="field"><label class="lbl" for="tar">Hoogste belastingschijf</label>
-        <select id="tar" aria-describedby="tar-hint"><option value="0.5">50%</option><option value="0.45">45%</option><option value="0.4">40%</option><option value="0.25">25%</option></select></div>
-      <div class="field"><label class="lbl" for="gem">Gemeentebelasting</label><div class="unit"><span aria-hidden="true">%</span><input type="text" id="gem" inputmode="decimal" value="7" autocomplete="off" aria-describedby="gem-fout"></div><div class="fout" id="gem-fout"></div></div>
+        <select id="tar" aria-describedby="tar-hint"><option value="0.5">50%</option><option value="0.45" selected>45%</option><option value="0.4">40%</option><option value="0.25">25%</option></select></div>
+      <div class="field"><label class="lbl" for="gem">Gemeentebelasting</label><div class="unit"><span aria-hidden="true">%</span><input type="text" id="gem" inputmode="decimal" value="7,2" autocomplete="off" aria-describedby="gem-fout"></div><div class="fout" id="gem-fout"></div></div>
     </div>
-    <div class="hint" id="tar-hint">Keer je jezelf genoeg loon uit voor het verlaagd tarief van je vennootschap? Dan zit je zo goed als zeker in de schijf van 50%.</div>
+    <div class="hint" id="tar-hint" style="margin:-8px 0 16px">Keer je jezelf het minimum van € 51.000 bruto per jaar uit voor het verlaagd tarief van je vennootschap? Dan zit je meestal in de schijf van 45%. De schijf van 50% begint pas rond € 63.000 bruto loon per jaar.</div>
+    <div class="field">
+      <label class="lbl" for="venb">Vennootschapsbelasting van je vennootschap</label>
+      <select id="venb" aria-describedby="venb-hint"><option value="0.2" selected>20% (verlaagd tarief)</option><option value="0.25">25% (gewoon tarief)</option></select>
+      <div class="hint" id="venb-hint">Het verlaagd tarief geldt op de eerste € 100.000 winst, als je jezelf genoeg loon uitkeert. Huur en bureauvergoeding kosten je vennootschap geld, maar ze trekt ze af. Daarom rekent de calculator jou en je vennootschap samen.</div>
+    </div>
   </section>
   </div>
 
@@ -250,7 +255,7 @@ details.uitleg:nth-of-type(3n){border-left-color:var(--lila-licht)}
   <details class="uitleg">
     <summary>Hoe rekent deze calculator?</summary>
     <ul id="regels"></ul>
-    <p class="klein">De uitkomst is een schatting voor jou alleen, zonder je andere inkomsten of aftrekken. Leg ze voor aan je boekhouder voor je een huurcontract opmaakt.</p>
+    <p class="klein">De uitkomst is een schatting voor jou en je vennootschap, zonder je andere inkomsten of aftrekken. Leg ze voor aan je boekhouder voor je een huurcontract opmaakt.</p>
   </details>
 
   <details class="uitleg">
@@ -335,7 +340,7 @@ var CONFIG = {
   trajectenIntro: 'Huur, onkostenvergoeding, loon of dividend: elke keuze heeft een prijs. In mijn trajecten leer je zelf zien wat elke euro uit je vennootschap jou netto oplevert. Mijn trajecten zijn er exclusief voor vrouwelijke ondernemers.',
   vraagTekst: 'Wil je dit elk jaar zelf kunnen inschatten?',
   knopTekst: 'Ontdek mijn trajecten',
-  voorbeeld: { ki: '1.500', m2b: '15', m2t: '150', own: '1', share: '50', huur: '', meub: '', ener: '', tar: '0.5', gem: '7' }
+  voorbeeld: { ki: '1.500', m2b: '15', m2t: '150', own: '1', share: '50', huur: '', meub: '', ener: '', tar: '0.45', gem: '7,2', venb: '0.2' }
 };
 /* ================================================================================ */
 
@@ -386,7 +391,8 @@ function zetRegels(j){
     '<li>Huur boven het maximum wordt <b>belast als loon</b>. Dat heet herkwalificatie. De calculator rekent daar indicatief ' + pct(CONFIG.socialeBijdragen) + ' sociale bijdragen en ' + pct(CONFIG.beroepskostenLoon) + ' forfaitaire beroepskosten op.</li>' +
     '<li>Ben je samen eigenaar, dan geldt het maximum voor jouw aandeel. Het deel van je partner wordt niet als loon belast als die geen bestuurder is van je vennootschap.</li>' +
     '<li><b>Meubels</b> zijn roerend inkomen: ' + pct(CONFIG.meubelForfait) + ' kosten eraf, de rest belast aan ' + pct(CONFIG.meubelTarief) + ' plus gemeentebelasting.</li>' +
-    '<li>De <b>bureauvergoeding</b> is ' + eur(j.bureauMaand) + ' per maand. Voor ' + j.jaar + ' is dat samen ' + eur(j.bureauJaar) + ' (' + j.bureauUitleg + '). Ze is belastingvrij en dekt ook je energie en het gebruik van de ruimte. Voorwaarde: je werkt structureel van thuis uit, gemiddeld minstens één dag per week. Voor dezelfde ruimte kies je de huur of de vergoeding, nooit allebei.</li>';
+    '<li>De <b>bureauvergoeding</b> is ' + eur(j.bureauMaand) + ' per maand. Voor ' + j.jaar + ' is dat samen ' + eur(j.bureauJaar) + ' (' + j.bureauUitleg + '). Ze dekt ook je energie en het gebruik van de ruimte. Voor werknemers is ze belastingvrij volgens circulaire 2021/C/20. Als bedrijfsleider aanvaardt de fiscus dit bedrag niet automatisch, zoals bij werknemers: leg het daarom goed vast. De calculator rekent ze belastingvrij. Voorwaarde: je werkt structureel van thuis uit, gemiddeld minstens één dag per week. Voor dezelfde ruimte kies je de huur of de vergoeding, nooit allebei.</li>' +
+    '<li><b>De vergelijking</b> telt jou en je vennootschap samen. Je vennootschap betaalt de huur, de meubels en de energie, of de bureauvergoeding, en trekt die af aan haar tarief vennootschapsbelasting. Wat jij netto krijgt, min wat het je vennootschap na belasting kost, geeft per keuze het voordeel. Geld dat in je vennootschap blijft, telt de calculator euro voor euro mee, zonder de belasting die je later betaalt als je het eruit haalt.</li>';
 }
 
 function zetFout(id, tekst){
@@ -437,6 +443,7 @@ function bereken(){
 
   var ki = w.ki, m2b = w.m2b, m2t = w.m2t;
   var gem = (w.gem || 0) / 100, T = parseFloat($('tar').value) * (1 + gem);
+  var venb = parseFloat($('venb').value);
   var partner = share < 1;
 
   /* maximale huur */
@@ -469,7 +476,12 @@ function bereken(){
 
   var netto = huurJij - belOnr - soc - belExtra + meubJ - belMeub + ener;
   var forf = j.bureauJaar;
-  var verschil = netto - forf, huurWint = verschil > 0, klein = Math.abs(verschil) < CONFIG.kleinVerschil;
+  /* vergelijking jij en je vennootschap samen: wat de vennootschap betaalt, min haar besparing op vennootschapsbelasting */
+  var kostHuur = huurJij + meubJ + ener, kostHuurNa = kostHuur * (1 - venb);
+  var kostForfNa = forf * (1 - venb);
+  var samenHuur = netto - kostHuurNa, samenForf = forf - kostForfNa;
+  var verschil = samenHuur - samenForf, huurWint = verschil > 0, klein = Math.abs(verschil) < CONFIG.kleinVerschil;
+  var persVerschil = netto - forf;
 
   /* hoofdgetal en advies */
   var h = '<h2>Jouw resultaat</h2>';
@@ -477,17 +489,22 @@ function bereken(){
   h += '<div class="big">' + eur(maxJij / 12) + ' <span style="font-size:.5em">per maand</span></div>';
   h += '<p class="lead">Dat is ' + eur0(maxJij) + ' per jaar. Daarboven wordt de huur belast als loon.' + (partner ? ' Voor de hele ruimte, met het deel van je partner erbij: ' + eur(maxTot / 12) + ' per maand.' : '') + '</p>';
 
+  var voorwaarde = ' Voorwaarde: je werkt structureel van thuis uit, gemiddeld minstens één dag per week.';
   var advies;
-  if(klein) advies = 'Het verschil is klein: ' + eur0(Math.abs(verschil)) + ' per jaar. <b>Kies de bureauvergoeding</b>, want die vraagt veel minder papierwerk.';
-  else if(huurWint) advies = '<b>Kies de huur.</b> Die levert jou ' + eur0(verschil) + ' per jaar meer op dan de bureauvergoeding.';
-  else advies = '<b>Kies de bureauvergoeding.</b> Die levert jou ' + eur0(-verschil) + ' per jaar meer op dan de huur, zonder huurcontract.';
+  if(klein) advies = 'Het verschil is klein: jij en je vennootschap houden samen ' + eur0(Math.abs(verschil)) + ' per jaar ' + (huurWint ? 'meer' : 'minder') + ' over met de huur. <b>Kies de bureauvergoeding</b>, want die vraagt veel minder papierwerk.' + voorwaarde;
+  else if(huurWint) advies = '<b>Kies de huur.</b> Jij en je vennootschap houden samen ' + eur0(verschil) + ' per jaar meer over dan met de bureauvergoeding.';
+  else advies = '<b>Kies de bureauvergoeding.</b> Jij en je vennootschap houden samen ' + eur0(-verschil) + ' per jaar meer over dan met de huur, en je hebt geen huurcontract nodig.' + (persVerschil > 0 ? ' Via de huur krijg jij zelf wel ' + eur0(persVerschil) + ' meer in handen, maar je vennootschap betaalt daar na belasting ' + eur0(kostHuurNa - kostForfNa) + ' meer voor.' : '') + voorwaarde;
   h += '<p class="advies">' + advies + '</p>';
 
+  var wH = huurWint && !klein, wF = !wH;
   h += '<div class="kpis">' +
-    '<div class="kpi"><div class="k">' + (leeg ? 'Huur aan het maximum' : 'Huur die je vraagt') + (partner ? ', jouw deel' : '') + '</div><div class="v">' + eur0(huurJij) + '</div><div class="k">per jaar, bruto</div></div>' +
-    '<div class="kpi' + (huurWint && !klein ? ' win' : '') + '"><div class="k">Netto voor jou via huur' + (ener > 0 ? ' en energie' : '') + '</div><div class="v">' + eur0(netto) + '</div>' + (huurWint && !klein ? '<div class="w">Levert het meest op</div>' : '<div class="k">per jaar</div>') + '</div>' +
-    '<div class="kpi' + (!huurWint || klein ? ' win' : '') + '"><div class="k">Netto via de bureauvergoeding</div><div class="v">' + eur0(forf) + '</div>' + (!huurWint || klein ? '<div class="w">Jouw beste keuze</div>' : '<div class="k">per jaar, belastingvrij</div>') + '</div>' +
+    '<div class="kpi' + (wH ? ' win' : '') + '"><div class="k">Via huur' + (meubJ > 0 ? ', meubels' : '') + (ener > 0 ? ' en energie' : '') + ': netto voor jou</div><div class="v">' + eur0(netto) + '</div><div class="k">kost je vennootschap ' + eur0(kostHuurNa) + ' na belasting</div>' + (wH ? '<div class="w">Levert samen het meest op</div>' : '') + '</div>' +
+    '<div class="kpi' + (wF ? ' win' : '') + '"><div class="k">Via de bureauvergoeding: netto voor jou</div><div class="v">' + eur0(forf) + '</div><div class="k">kost je vennootschap ' + eur0(kostForfNa) + ' na belasting</div>' + (wF ? '<div class="w">Jouw beste keuze</div>' : '') + '</div>' +
+    '<div class="kpi"><div class="k">Verschil voor jou en je vennootschap samen</div><div class="v">' + eur0(Math.abs(verschil)) + '</div><div class="k">per jaar in het voordeel van ' + (huurWint ? 'de huur' : 'de bureauvergoeding') + '</div></div>' +
     '</div>';
+
+  h += '<div class="note">Als bedrijfsleider aanvaardt de fiscus de bureauvergoeding niet automatisch, zoals bij werknemers. Leg ze daarom vast: een schriftelijke beslissing van je vennootschap, een lijst met je thuiswerkdagen, een korte berekening van je kosten en een vermelding op je fiche 281.20. Wil je volledige zekerheid, vraag dan een ruling aan.</div>';
+  if(meubJ > 0) h += '<div class="note">Op de huur van meubels houdt je vennootschap 30% roerende voorheffing in op de helft van het bedrag, en stort die aan de fiscus. Dat is een voorschot op de belasting op je meubels, die al in deze berekening zit.</div>';
 
   /* belangrijke waarschuwingen blijven zichtbaar */
   if(extra > 0) h += '<div class="note">Je vraagt ' + eur0(extra) + ' per jaar meer dan het maximum. Dat stuk wordt belast als loon, met sociale bijdragen, en je vennootschap moet er bedrijfsvoorheffing op inhouden: een voorschot op je belastingen.</div>';
@@ -515,9 +532,18 @@ function bereken(){
     '<div class="r tot"><span>Netto voor jou</span><b>' + eur(netto) + '</b></div></div>';
   h += '<div class="stappen"><div class="t">De bureauvergoeding in ' + j.jaar + '</div>' +
     '<div class="r"><span>' + j.bureauUitleg.charAt(0).toUpperCase() + j.bureauUitleg.slice(1) + '</span><b>' + eur(forf) + '</b></div></div>';
-  h += '<div class="tip">Voor je vennootschap zijn huur en bureauvergoeding allebei volledig aftrekbaar. De bureauvergoeding dekt ook je energie en het gebruik van de ruimte, dus je laat dan niets extra vergoeden voor dezelfde kosten. Je pc en internet mag je wel apart laten vergoeden.</div>';
-  h += '<div class="tip">Let op: de regels voor de bureauvergoeding zijn officieel geschreven voor werknemers. Voor bedrijfsleiders volgt de fiscus het bedrag in de praktijk meestal. Leg de vergoeding vast in een beslissing van je bestuursorgaan en zorg dat je echt geregeld thuis werkt.</div>';
-  if(partner) h += '<div class="tip">Je partner betaalt zelf belasting op zijn of haar deel van de huur. Dat zit niet in deze berekening.</div>';
+  h += '<div class="stappen"><div class="t">Jij en je vennootschap samen, per jaar</div>' +
+    '<div class="r"><span>Huur' + (meubJ > 0 ? ', meubels' : '') + (ener > 0 ? ' en energie' : '') + ': netto voor jou</span><b>' + eur(netto) + '</b></div>' +
+    '<div class="r"><span>Wat je vennootschap betaalt</span><b>' + eur(-kostHuur) + '</b></div>' +
+    '<div class="r"><span>Besparing vennootschapsbelasting (' + pct(venb) + ')</span><b>' + eur(kostHuur * venb) + '</b></div>' +
+    '<div class="r tot"><span>Samen via de huur</span><b>' + eur(samenHuur) + '</b></div>' +
+    '<div class="r" style="margin-top:8px"><span>Bureauvergoeding: netto voor jou</span><b>' + eur(forf) + '</b></div>' +
+    '<div class="r"><span>Wat je vennootschap betaalt</span><b>' + eur(-forf) + '</b></div>' +
+    '<div class="r"><span>Besparing vennootschapsbelasting (' + pct(venb) + ')</span><b>' + eur(forf * venb) + '</b></div>' +
+    '<div class="r tot"><span>Samen via de bureauvergoeding</span><b>' + eur(samenForf) + '</b></div></div>';
+  h += '<div class="tip">Voor je vennootschap zijn huur en bureauvergoeding allebei aftrekbaar. De calculator rekent die besparing mee. De bureauvergoeding dekt ook je energie en het gebruik van de ruimte, dus je laat dan niets extra vergoeden voor dezelfde kosten.</div>';
+  h += '<div class="tip">Voor werknemers bestaan er ook vaste bedragen voor pc en internet. Voor jou als bedrijfsleider geldt daar hetzelfde voorbehoud als bij de bureauvergoeding. Het veiligst laat je je vennootschap de echte kosten terugbetalen, op basis van je facturen en het deel dat je beroepsmatig gebruikt.</div>';
+  if(partner) h += '<div class="tip">Je partner krijgt zijn of haar deel van de huur en betaalt daar zelf belasting op. Dat deel zit niet in de vergelijking: je vennootschap betaalt het en trekt het af, en de belasting van je partner hangt af van zijn of haar eigen inkomen. De vergelijking gebruikt jouw deel van de huur en de meubels.</div>';
   h += '</details>';
 
   /* afdrukversie: je gegevens */
@@ -529,6 +555,7 @@ function bereken(){
     (meubJ > 0 ? '<div class="r"><span>Huur meubels per maand</span><b>' + eur(w.meub) + '</b></div>' : '') +
     (ener > 0 ? '<div class="r"><span>Energievergoeding per maand</span><b>' + eur(w.ener) + '</b></div>' : '') +
     '<div class="r"><span>Hoogste schijf en gemeentebelasting</span><b>' + pct(parseFloat($('tar').value)) + ' en ' + pct(gem) + '</b></div>' +
+    '<div class="r"><span>Vennootschapsbelasting</span><b>' + pct(venb) + '</b></div>' +
     '<div class="r"><span>Inkomstenjaar</span><b>' + j.jaar + ' (aanslagjaar ' + aj + ')</b></div></div>';
 
   h += '<div class="result-knoppen"><button type="button" class="btn licht" onclick="drukAf()">Druk af of bewaar als pdf</button></div>';
@@ -557,7 +584,7 @@ function vulVoorbeeld(){
 }
 function wisAlles(){
   ['ki','m2b','m2t','huur','meub','ener'].forEach(function(id){ $(id).value = ''; });
-  $('own').value = '1'; $('share').value = '50'; $('tar').value = '0.5'; $('gem').value = '7';
+  $('own').value = '1'; $('share').value = '50'; $('tar').value = '0.45'; $('gem').value = '7,2'; $('venb').value = '0.2';
   bereken();
   $('ki').focus();
 }
@@ -567,7 +594,7 @@ function drukAf(){
 }
 function naarTrajecten(){ $('trajecten').scrollIntoView({behavior:'smooth', block:'start'}); }
 
-['ki','m2b','m2t','own','share','jaar','huur','meub','ener','tar','gem'].forEach(function(id){
+['ki','m2b','m2t','own','share','jaar','huur','meub','ener','tar','gem','venb'].forEach(function(id){
   $(id).addEventListener('input', bereken); $(id).addEventListener('change', bereken);
 });
 VELDEN.forEach(function(id){ $(id).addEventListener('blur', function(){ formatteer(id); }); });
