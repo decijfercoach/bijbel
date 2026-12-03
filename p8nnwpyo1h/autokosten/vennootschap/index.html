@@ -22,9 +22,9 @@
 @font-face{font-family:'Outfit';src:url('../../fonts/outfit-800.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
 :root{
   /* brandingpalet (00 Kern/05-merk-en-huisstijl.md): Ivory, Soft Ember, Sky, Rouge, Ember, Midnight, Fuchsia */
-  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#9a2344;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#c81f73;
-  --sky-zacht:#eef1fa;--midnight-donker:#4a5a8f;
-  --ink:#2b1d22;--muted:#6f565d;--line:#f1dccd;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
+  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#e72687;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#bb2d53;
+  --sky-zacht:#fef0e6;--midnight-donker:#bb2d53;
+  --ink:#2b1d22;--muted:#6f565d;--line:#fac196;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--creme);color:var(--ink);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.55;font-weight:400}
@@ -33,9 +33,9 @@ b,strong{font-weight:700}
 a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--roze);outline-offset:2px}
 .terug{display:inline-block;color:var(--bordeaux);font-weight:600;font-size:14.5px;text-decoration:none;margin:0 0 12px;padding:4px 0}
 .terug:hover{text-decoration:underline}
-.hero{background:linear-gradient(180deg,var(--lila-licht) 0%,#dcc3c8 55%,var(--perzik) 100%);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
+.hero{background:var(--perzik);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
 .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bordeaux);font-weight:700;margin:0 0 10px}
-h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--bordeaux);margin:0 0 12px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--ink);margin:0 0 12px}
 .hero-note{margin:14px 0 0;font-size:13.5px;font-weight:600;color:var(--bordeaux)}
 .intro{margin:0;font-size:16.5px}
 .card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:24px 22px;margin-bottom:18px}
@@ -50,9 +50,9 @@ label.lbl{display:block;font-weight:600;font-size:15px;margin:0 0 7px}
 .hint{font-size:13.5px;color:var(--muted);margin-top:6px}
 .fout{font-size:13.5px;color:var(--bordeaux);font-weight:700;margin-top:6px}
 .fout:empty{display:none}
-select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fffaf6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
+select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fef0e6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
 select:focus,input[type=text]:focus{border-color:var(--roze);box-shadow:0 0 0 3px rgba(231,38,135,.18)}
-input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
+input[aria-invalid=true]{border-color:var(--bordeaux);background:#fef0e6}
 .money{position:relative}
 .money span{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
 .money input{padding-left:30px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
@@ -61,8 +61,8 @@ input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
 .unit input{padding-right:52px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .keuze{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
-.keuze label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;background:#fffaf6;font-size:15px}
-.keuze label:has(input:checked){border-color:var(--roze);background:#fdeef6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
+.keuze label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;background:#fef0e6;font-size:15px}
+.keuze label:has(input:checked){border-color:var(--roze);background:#fef0e6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
 .keuze input{margin-top:4px;accent-color:var(--roze)}
 .keuze b{display:block}
 .keuze span.k{font-size:13.5px;color:var(--muted)}
@@ -71,7 +71,7 @@ input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
 .btn{display:inline-flex;align-items:center;gap:6px;background:var(--bordeaux);color:var(--creme);border:0;border-radius:999px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;transition:background .15s;min-height:44px}
 .btn:hover{background:var(--bordeaux-donker)}
 .btn.ghost{background:transparent;color:var(--bordeaux);border:1.5px solid var(--bordeaux)}
-.btn.ghost:hover{background:#fff1f4}
+.btn.ghost:hover{background:#fef0e6}
 .btn.licht{background:var(--creme);color:var(--bordeaux)}
 .btn.licht:hover{background:#fff}
 .btn.blauw{background:var(--lila-licht);color:var(--ink)}
@@ -174,7 +174,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
   .kpis .kpi,.meer,.note,.tip,.advies{background:#fff !important;border:1px solid #ddd}
   .meer summary::after,.uitleg summary::after{content:''}
   .vgl th,.vgl td{border-bottom:1px solid #ddd}
-  .vgl tr.nu td{background:#eef1fa !important}
+  .vgl tr.nu td{background:#fef0e6 !important}
   .uitleg{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
   .uitleg > *{display:block}
   .disclaimer{color:#333}
@@ -247,7 +247,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
 
   <section class="card" aria-labelledby="h-kosten">
     <h2 id="h-kosten">De kosten van een jaar</h2>
-    <p class="sub">Bedragen zonder btw, zoals in je boekhouding. De calculator rekent zelf de btw erbij die je vennootschap niet terugkrijgt.</p>
+    <p class="sub">Bedragen zonder btw, zoals in je boekhouding. De calculator rekent zelf de btw erbij die je vennootschap niet terugkrijgt. Op een terugbetaling van laden thuis staat geen btw.</p>
     <div class="two">
       <div class="field">
         <label class="lbl" for="afschr">Afschrijving, leasing of huur</label>
@@ -271,7 +271,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <div class="field">
         <label class="lbl" for="rente">Interesten van de lening of leasing</label>
         <div class="money"><span aria-hidden="true">€</span><input type="text" id="rente" inputmode="decimal" placeholder="bv. 400" autocomplete="off" aria-describedby="rente-hint rente-fout"></div>
-        <div class="hint" id="rente-hint">Enkel het interestdeel, niet het kapitaal.</div>
+        <div class="hint" id="rente-hint">Enkel het interestdeel van een lening of een financiële leasing, niet het kapitaal. Huurt of leaset je vennootschap de wagen met een vaste maandprijs, dan zit de interest al in die prijs: laat dit veld dan leeg.</div>
         <div class="fout" id="rente-fout"></div>
       </div>
     </div>
@@ -282,10 +282,18 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
         <div class="fout" id="brand-fout"></div>
       </div>
       <div class="field" id="ladenWrap">
-        <label class="lbl" for="laden">Laden, op het werk, thuis en onderweg</label>
-        <div class="money"><span aria-hidden="true">€</span><input type="text" id="laden" inputmode="decimal" placeholder="bv. 900" autocomplete="off" aria-describedby="laden-hint laden-fout"></div>
-        <div class="hint" id="laden-hint">Betaalt je vennootschap je laden thuis terug, tel dat dan ook mee.</div>
+        <label class="lbl" for="laden">Laden op het werk en onderweg, zonder btw</label>
+        <div class="money"><span aria-hidden="true">€</span><input type="text" id="laden" inputmode="decimal" placeholder="bv. 600" autocomplete="off" aria-describedby="laden-hint laden-fout"></div>
+        <div class="hint" id="laden-hint">Facturen op naam van je vennootschap, bv. van een laadkaart. Daar zit 21% btw op. Staat de laadpaal thuis op een energiecontract van je vennootschap, tel die stroom dan ook hier.</div>
         <div class="fout" id="laden-fout"></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="field" id="ladenThuisWrap">
+        <label class="lbl" for="ladenThuis">Laden thuis dat je vennootschap je terugbetaalt</label>
+        <div class="money"><span aria-hidden="true">€</span><input type="text" id="ladenThuis" inputmode="decimal" placeholder="bv. 400" autocomplete="off" aria-describedby="ladenThuis-hint ladenThuis-fout"></div>
+        <div class="hint" id="ladenThuis-hint">Het bedrag dat je vennootschap je terugbetaalt voor de stroom op je eigen energiecontract. Op die terugbetaling zit geen btw, dus je vennootschap krijgt er ook geen terug.</div>
+        <div class="fout" id="ladenThuis-fout"></div>
       </div>
     </div>
   </section>
@@ -342,7 +350,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <li>Rij je met de wagen van je vennootschap ook privé, dan krijg je een <b>voordeel alle aard</b>. Jij betaalt daar personenbelasting op, alsof je vennootschap je wat extra loon gaf.</li>
       <li>Je vennootschap betaalt er ook iets op: <b>17% van je voordeel alle aard</b> is een verworpen uitgave. Betaalt ze ook je privé brandstof of laden, dan is het <b>40%</b>.</li>
       <li>Een <b>verworpen uitgave</b> is een kost die je vennootschap wel betaalt, maar die ze niet van haar winst mag aftrekken. Ze betaalt er dus vennootschapsbelasting op.</li>
-      <li>Je voordeel alle aard is de cataloguswaarde × een CO2 percentage × 6/7 × een percentage voor de ouderdom van de wagen. Een elektrische wagen telt aan 4%, en het minimum is € 1.690 per jaar (2026).</li>
+      <li>Je voordeel alle aard is de cataloguswaarde × een CO2 percentage × 6/7 × een percentage voor de ouderdom van de wagen. Een elektrische wagen telt aan 4%, en het minimum is € 1.690 per jaar in 2026 (€ 1.650 in 2025).</li>
       <li data-wagen hidden>Wat jij zelf betaalt op je voordeel alle aard en of je onder de 20% regel voor het verlaagd tarief blijft, zie je in de calculator <a href="../../wagen/">Wagen kopen, leasen of renten</a>.</li>
     </ul>
   </details>
@@ -353,7 +361,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <li>Op een personenwagen krijgt je vennootschap hoogstens <b>50%</b> van de btw terug, ook als je er weinig privé mee rijdt. Rij je meer dan de helft privé, dan is het minder.</li>
       <li>De btw die ze niet terugkrijgt, is een gewone autokost. Ze valt onder hetzelfde aftrekpercentage als de rest.</li>
       <li>Op de verzekering, de verkeersbelasting en de interesten staat geen btw.</li>
-      <li>Alle bedragen die je invult, zijn zonder btw. De calculator rekent met 21% btw.</li>
+      <li>De bedragen die je invult, zijn zonder btw. De calculator rekent met 21% btw. Op een terugbetaling van je laadkosten thuis staat geen btw: die telt zoals je ze invult.</li>
       <li data-wagen hidden>Twijfel je nog tussen kopen, leasen of renten? Vergelijk het in de calculator <a href="../../wagen/">Wagen kopen, leasen of renten</a>.</li>
     </ul>
   </details>
@@ -410,7 +418,7 @@ var CONFIG = {
     rente: 1
   },
   /* voordeel alle aard per inkomstenjaar; ontbreekt een jaar, dan rekent de calculator met het laatst gekende jaar */
-  vaa: { 2026: { benzine: 70, diesel: 58, min: 1690 } },
+  vaa: { 2025: { benzine: 71, diesel: 59, min: 1650 }, 2026: { benzine: 70, diesel: 58, min: 1690 } },
   vaaPct: { basis: 5.5, perGram: 0.1, min: 4, max: 18 },
   ouderdom: [1, 0.94, 0.88, 0.82, 0.76, 0.70],
   vuZonder: 0.17, vuMet: 0.40,
@@ -476,8 +484,9 @@ function formatteer(id){
 
 /* ---------- de fiscale regels (zelfde functie in autokosten/eenmanszaak/) ---------- */
 function isPhev(a){ return a === 'phb' || a === 'phd'; }
+function isDiesel(a){ return a === 'd' || a === 'hyd' || a === 'phd'; }   /* ook hybrides op diesel krijgen coëfficiënt 1 */
 function gram(aandr, co2){
-  var c = CONFIG.aftrek.coef, k = aandr === 'd' ? c.d : (aandr === 'cng' ? c.cng : c.standaard);
+  var c = CONFIG.aftrek.coef, k = isDiesel(aandr) ? c.d : (aandr === 'cng' ? c.cng : c.standaard);
   return Math.round((1.2 - 0.005 * k * co2) * 1000) / 1000;
 }
 function uitJaar(tabel, jaar){
@@ -545,7 +554,7 @@ function jaarNota(jaar){
   var t = 'Regels voor inkomstenjaar ' + jaar + ' (aanslagjaar ' + (jaar + 1) + ').';
   if(jaar > HUIDIG) t += ' Dat jaar is nog niet begonnen: je ziet wat de wet vandaag voorziet.';
   var vi = vaaInfo(jaar);
-  if(vi.jaar !== jaar) t += ' Voor het voordeel alle aard rekent de calculator met de cijfers van ' + vi.jaar + ', want die van ' + jaar + ' zijn nog niet bekend.';
+  if(vi.jaar < jaar) t += ' Voor het voordeel alle aard rekent de calculator met de cijfers van ' + vi.jaar + ', want die van ' + jaar + ' zijn nog niet bekend.';
   $('heroNote').textContent = t + ' Deze calculator vervangt geen persoonlijk advies.';
   $('disclaimer').textContent = 'Deze calculator geeft een indicatieve berekening voor inkomstenjaar ' + jaar + ' (aanslagjaar ' + (jaar + 1) + ') voor een personenwagen van een vennootschap. Regels kunnen wijzigen. De calculator houdt geen rekening met de andere kosten en inkomsten van je vennootschap en vervangt geen persoonlijk advies van je boekhouder. Regels laatst gecontroleerd op ' + CONFIG.gecontroleerd + '.';
 }
@@ -556,7 +565,7 @@ function zetRegels(){
     '<li><b>Wagens met uitstoot besteld tussen 1 juli 2023 en eind 2025</b>, ook plug in hybrides, hebben geen minimum meer, en een maximum van 75% in 2025, 50% in 2026, 25% in 2027 en 0% vanaf 2028.</li>' +
     '<li><b>Wagens met uitstoot besteld vanaf 2026</b> zijn niet meer aftrekbaar, ook plug in hybrides niet. De gunstregeling voor plug in hybrides geldt enkel voor zelfstandigen met een eenmanszaak.</li>' +
     '<li><b>Elektrische wagens</b> zijn 100% aftrekbaar als je vennootschap ze voor 2027 bestelt. Bestelt ze later, dan is het 95% (2027), 90% (2028), 82,5% (2029), 75% (2030) en 67,5% (vanaf 2031), voor de hele looptijd. Laden volgt hetzelfde percentage.</li>' +
-    '<li><b>Plug in hybride besteld vanaf 2023</b>: de brandstof is hoogstens 50% aftrekbaar, het laden volgt de wagen.</li>' +
+    '<li><b>Plug in hybride besteld tussen 1 januari 2023 en eind 2025</b>: de brandstof is hoogstens 50% aftrekbaar, het laden volgt de wagen.</li>' +
     '<li><b>Een valse hybride</b> heeft een kleine batterij (minder dan 0,5 kWh per 100 kg) of stoot meer dan 50 g/km uit (75 g/km voor wagens volgens de Euro 6e bis norm). Dan telt de uitstoot van dezelfde wagen met enkel een benzine of dieselmotor. Bestaat die niet, dan vermenigvuldig je de uitstoot met 2,5. Vul in dat geval die uitstoot in.</li>' +
     '<li><b>Rij je ook privé</b>, dan is ' + pct(CONFIG.vuZonder, 0) + ' van je voordeel alle aard een extra verworpen uitgave, of ' + pct(CONFIG.vuMet, 0) + ' als je vennootschap ook je privé brandstof of laden betaalt. Dat geldt voor elke wagen, ook een elektrische.</li>' +
     '<li><b>De besparing</b> is het aftrekbare bedrag × het tarief van de vennootschapsbelasting. De belasting op de verworpen uitgaven is het niet aftrekbare deel × dat tarief.</li>';
@@ -589,6 +598,7 @@ function velden(){
   $('co2Wrap').hidden = ev;
   $('brandWrap').hidden = ev;
   $('ladenWrap').hidden = !(ev || ph);
+  $('ladenThuisWrap').hidden = !(ev || ph);
   $('vaaVelden').hidden = !$('prive').checked;
   $('aandr-hint').textContent = ph ? 'Een plug in hybride heeft een stekker om op te laden. Rijdt je wagen enkel met de energie die hij zelf opwekt, kies dan hybride zonder stekker.' : (a === 'hyb' || a === 'hyd') ? 'Ook een mild hybride valt hieronder.' : '';
   $('co2-hint').textContent = ph ? 'Meer dan 50 g/km (75 g/km bij Euro 6e bis) of een kleine batterij? Dan is het fiscaal een valse hybride: vul de uitstoot in van dezelfde wagen met enkel een benzine of dieselmotor.' : 'De gecombineerde WLTP waarde.';
@@ -601,7 +611,7 @@ function bereken(){
   jaarNota(jaar);
   var co2 = ev ? 0 : lees('co2', 'CO2 uitstoot', 500);
   var afschr = lees('afschr', 'Afschrijving, leasing of huur'), onderh = lees('onderh', 'Onderhoud'), verz = lees('verz', 'Verzekering'), rente = lees('rente', 'Interesten');
-  var brand = ev ? 0 : lees('brand', 'Brandstof'), laden = (ev || ph) ? lees('laden', 'Laden') : 0;
+  var brand = ev ? 0 : lees('brand', 'Brandstof'), laden = (ev || ph) ? lees('laden', 'Laden op het werk en onderweg') : 0, ladenThuis = (ev || ph) ? lees('ladenThuis', 'Laden thuis') : 0;
   var btwP = lees('btw', 'Btw die je vennootschap terugkrijgt', 50);
   var cat = prive ? lees('cat', 'Cataloguswaarde') : null, insch = null;
   if(prive){
@@ -616,7 +626,7 @@ function bereken(){
   if(/^\d{4}$/.test(best) && bj > jaar){ fouten.push('Wanneer bestelde je vennootschap de wagen: je rekent voor ' + jaar + ', maar ze bestelt pas in ' + bj + '. Kies een later jaar of een andere bestelling.'); return toonFouten(); }
   if(!ev && co2 === null) return toonLeeg('Vul de CO2 uitstoot van de wagen in. Zonder uitstoot kan de calculator het aftrekpercentage niet berekenen.');
   if(!ev && co2 === 0){ zetFout('co2', 'Een wagen met een verbrandingsmotor stoot altijd iets uit. Kies elektrisch als de wagen niets uitstoot.'); fouten.push('CO2 uitstoot'); return toonFouten(); }
-  var totaalIn = (afschr||0) + (onderh||0) + (verz||0) + (rente||0) + (brand||0) + (laden||0);
+  var totaalIn = (afschr||0) + (onderh||0) + (verz||0) + (rente||0) + (brand||0) + (laden||0) + (ladenThuis||0);
   if(totaalIn === 0) return toonLeeg('Vul de kosten van een jaar in. Dan zie je hier meteen hoeveel je vennootschap mag aftrekken.');
   if(prive && (cat === null || cat === 0 || insch === null)) return toonLeeg('Rij je ook privé met de wagen? Vul dan de cataloguswaarde en het jaar van de eerste inschrijving in. Rij je er nooit privé mee, haal dan het vinkje weg.');
 
@@ -624,7 +634,7 @@ function bereken(){
   var t = parseFloat($('venb').value), B = CONFIG.btw, r = (btwP === null ? 50 : btwP) / 100;
   function nietTerug(x){ return x * B * (1 - r); }
   var kAuto = (afschr||0) + (onderh||0) + (verz||0) + nietTerug((afschr||0) + (onderh||0));
-  var kBrand = (brand||0) + nietTerug(brand||0), kLaden = (laden||0) + nietTerug(laden||0), kRente = rente || 0;
+  var kBrand = (brand||0) + nietTerug(brand||0), kLaden = (laden||0) + nietTerug(laden||0) + (ladenThuis||0), kRente = rente || 0;   /* terugbetaling laden thuis: geen btw */
   var totaal = kAuto + kBrand + kLaden + kRente;
   var btwTerug = ((afschr||0) + (onderh||0) + (brand||0) + (laden||0)) * B * r;
   var posten = [
@@ -644,12 +654,15 @@ function bereken(){
 
   /* advies */
   var naam = NAMEN[aandr], advies;
-  var volgend = jaar < CONFIG.laatsteJaar ? regels(VORM, aandr, co2 || 0, best, jaar + 1).auto : R.auto;
+  /* volgend jaar: verschil in aftrek over alle posten (wagen, brandstof, laden) */
+  var Rv = jaar < CONFIG.laatsteJaar ? regels(VORM, aandr, co2 || 0, best, jaar + 1) : R, volgend = Rv.auto;
+  var sleutel = { 'Autokosten': 'auto', 'Brandstof': 'brandstof', 'Laden': 'laden', 'Interesten': 'rente' }, verliesVolgend = 0;
+  posten.forEach(function(x){ var pv = Rv[sleutel[x.n]]; verliesVolgend += x.k * (x.p - (pv === null ? 0 : pv)); });
   var nieuwJaar = Math.min(Math.max(HUIDIG, 2026), 2031), evNu = uitJaar(CONFIG.aftrek.elektrisch, nieuwJaar);
   if(R.auto === 0 && !ev){
     advies = '<b>Je vennootschap mag deze wagen in ' + jaar + ' niet meer aftrekken.</b> ' + (R.regime === 'nul' ? 'Een ' + naam + ' die je vennootschap vanaf 2026 bestelt, is volledig een verworpen uitgave.' : 'De afbouw voor wagens met uitstoot die ze tussen juli 2023 en eind 2025 bestelde, is voorbij.') + ' Een elektrische wagen die ze in ' + nieuwJaar + ' bestelt, is nog ' + pct(evNu) + ' aftrekbaar.';
-  } else if(volgend < R.auto - 0.0005){
-    advies = '<b>Volgend jaar daalt de aftrek naar ' + pct(volgend) + '.</b> Bij dezelfde kosten betaalt je vennootschap dan ongeveer ' + eur0((R.auto - volgend) * kAuto * t) + ' meer vennootschapsbelasting. Denk dus op tijd na over je volgende wagen.';
+  } else if(volgend < R.auto - 0.0005 && verliesVolgend * t >= 1){
+    advies = '<b>Volgend jaar daalt de aftrek naar ' + pct(volgend) + '.</b> Bij dezelfde kosten, brandstof en laden inbegrepen, betaalt je vennootschap dan ongeveer ' + eur0(verliesVolgend * t) + ' meer vennootschapsbelasting. Denk dus op tijd na over je volgende wagen.';
   } else if(ev){
     advies = '<b>Je elektrische wagen blijft ' + pct(R.auto) + ' aftrekbaar</b> zolang je vennootschap hem heeft. Dat percentage ligt vast op het moment van de bestelling.';
   } else {
@@ -688,7 +701,7 @@ function bereken(){
     h += '<tr' + (y === jaar ? ' class="nu"' : '') + '><td>' + y + (y === jaar ? ' (jouw keuze)' : '') + '</td><td>' + pct(Ry.auto) + '</td>' + (ev ? '' : '<td>' + pct(Ry.brandstof) + '</td>') + (ev || ph ? '<td>' + pct(Ry.laden) + '</td>' : '') + '</tr>';
   }
   h += '</table></div>';
-  h += '<div class="tip">De kosten in de tabel zijn zonder btw, plus de btw die je vennootschap niet terugkrijgt. Ze krijgt ' + pct(r) + ' van de btw op de wagen, de brandstof en het laden terug. De rest van de btw telt mee als autokost. Op verzekering en interesten staat geen btw.</div>';
+  h += '<div class="tip">De kosten in de tabel zijn zonder btw, plus de btw die je vennootschap niet terugkrijgt. Ze krijgt ' + pct(r) + ' van de btw op de wagen, de brandstof en het laden op het werk en onderweg terug. De rest van de btw telt mee als autokost. Op verzekering, interesten en de terugbetaling van laden thuis staat geen btw.</div>';
   h += '<div class="tip">De calculator rekent de ouderdom van je wagen in hele jaren. Je boekhouder rekent in maanden, dus het voordeel alle aard kan een beetje verschillen.</div>';
   h += '<div class="tip">Interesten zijn volgens de vakbronnen volledig aftrekbaar, ook als de wagen zelf weinig of niet aftrekbaar is. Laat dat bevestigen door je boekhouder.</div>';
   h += '</details>';
@@ -702,8 +715,8 @@ function bereken(){
   toon(h, 'Aftrekbaar in ' + jaar + ': ' + eur0(aftrekbaar) + ' per jaar, verworpen uitgaven ' + eur0(verworpen) + '.');
 }
 
-var VOORBEELD = { aandr: 'e', best: '2026', co2: '', jaar: String(Math.min(Math.max(HUIDIG, 2026), CONFIG.laatsteJaar)), afschr: '9.000', onderh: '600', verz: '1.400', rente: '', brand: '', laden: '1.000', prive: true, cat: '50.000', insch: String(Math.min(Math.max(HUIDIG, 2026), CONFIG.laatsteJaar)), tank: true, btw: '50', venb: '0.2' };
-var STANDAARD = { aandr: 'e', best: String(Math.min(Math.max(HUIDIG, 2026), 2031)), co2: '', jaar: String(Math.min(Math.max(HUIDIG, CONFIG.eersteJaar), CONFIG.laatsteJaar)), afschr: '', onderh: '', verz: '', rente: '', brand: '', laden: '', prive: true, cat: '', insch: '', tank: true, btw: '50', venb: '0.2' };
+var VOORBEELD = { aandr: 'e', best: '2026', co2: '', jaar: String(Math.min(Math.max(HUIDIG, 2026), CONFIG.laatsteJaar)), afschr: '9.000', onderh: '600', verz: '1.400', rente: '', brand: '', laden: '600', ladenThuis: '400', prive: true, cat: '50.000', insch: String(Math.min(Math.max(HUIDIG, 2026), CONFIG.laatsteJaar)), tank: true, btw: '50', venb: '0.2' };
+var STANDAARD = { aandr: 'e', best: String(Math.min(Math.max(HUIDIG, 2026), 2031)), co2: '', jaar: String(Math.min(Math.max(HUIDIG, CONFIG.eersteJaar), CONFIG.laatsteJaar)), afschr: '', onderh: '', verz: '', rente: '', brand: '', laden: '', ladenThuis: '', prive: true, cat: '', insch: '', tank: true, btw: '50', venb: '0.2' };
 function zet(w){
   Object.keys(w).forEach(function(id){
     var el = $(id); if(!el) return;
