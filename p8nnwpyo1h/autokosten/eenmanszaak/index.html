@@ -22,9 +22,9 @@
 @font-face{font-family:'Outfit';src:url('../../fonts/outfit-800.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
 :root{
   /* brandingpalet (00 Kern/05-merk-en-huisstijl.md): Ivory, Soft Ember, Sky, Rouge, Ember, Midnight, Fuchsia */
-  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#9a2344;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#c81f73;
-  --sky-zacht:#eef1fa;--midnight-donker:#4a5a8f;
-  --ink:#2b1d22;--muted:#6f565d;--line:#f1dccd;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
+  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#e72687;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#bb2d53;
+  --sky-zacht:#fef0e6;--midnight-donker:#bb2d53;
+  --ink:#2b1d22;--muted:#6f565d;--line:#fac196;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--creme);color:var(--ink);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.55;font-weight:400}
@@ -33,9 +33,9 @@ b,strong{font-weight:700}
 a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--roze);outline-offset:2px}
 .terug{display:inline-block;color:var(--bordeaux);font-weight:600;font-size:14.5px;text-decoration:none;margin:0 0 12px;padding:4px 0}
 .terug:hover{text-decoration:underline}
-.hero{background:linear-gradient(180deg,var(--lila-licht) 0%,#dcc3c8 55%,var(--perzik) 100%);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
+.hero{background:var(--perzik);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
 .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bordeaux);font-weight:700;margin:0 0 10px}
-h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--bordeaux);margin:0 0 12px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--ink);margin:0 0 12px}
 .hero-note{margin:14px 0 0;font-size:13.5px;font-weight:600;color:var(--bordeaux)}
 .intro{margin:0;font-size:16.5px}
 .card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:24px 22px;margin-bottom:18px}
@@ -50,9 +50,9 @@ label.lbl{display:block;font-weight:600;font-size:15px;margin:0 0 7px}
 .hint{font-size:13.5px;color:var(--muted);margin-top:6px}
 .fout{font-size:13.5px;color:var(--bordeaux);font-weight:700;margin-top:6px}
 .fout:empty{display:none}
-select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fffaf6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
+select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fef0e6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
 select:focus,input[type=text]:focus{border-color:var(--roze);box-shadow:0 0 0 3px rgba(231,38,135,.18)}
-input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
+input[aria-invalid=true]{border-color:var(--bordeaux);background:#fef0e6}
 .money{position:relative}
 .money span{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
 .money input{padding-left:30px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
@@ -61,8 +61,8 @@ input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
 .unit input{padding-right:52px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .keuze{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
-.keuze label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;background:#fffaf6;font-size:15px}
-.keuze label:has(input:checked){border-color:var(--roze);background:#fdeef6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
+.keuze label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;background:#fef0e6;font-size:15px}
+.keuze label:has(input:checked){border-color:var(--roze);background:#fef0e6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
 .keuze input{margin-top:4px;accent-color:var(--roze)}
 .keuze b{display:block}
 .keuze span.k{font-size:13.5px;color:var(--muted)}
@@ -71,7 +71,7 @@ input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
 .btn{display:inline-flex;align-items:center;gap:6px;background:var(--bordeaux);color:var(--creme);border:0;border-radius:999px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;transition:background .15s;min-height:44px}
 .btn:hover{background:var(--bordeaux-donker)}
 .btn.ghost{background:transparent;color:var(--bordeaux);border:1.5px solid var(--bordeaux)}
-.btn.ghost:hover{background:#fff1f4}
+.btn.ghost:hover{background:#fef0e6}
 .btn.licht{background:var(--creme);color:var(--bordeaux)}
 .btn.licht:hover{background:#fff}
 .btn.blauw{background:var(--lila-licht);color:var(--ink)}
@@ -174,7 +174,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
   .kpis .kpi,.meer,.note,.tip,.advies{background:#fff !important;border:1px solid #ddd}
   .meer summary::after,.uitleg summary::after{content:''}
   .vgl th,.vgl td{border-bottom:1px solid #ddd}
-  .vgl tr.nu td{background:#eef1fa !important}
+  .vgl tr.nu td{background:#fef0e6 !important}
   .uitleg{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
   .uitleg > *{display:block}
   .disclaimer{color:#333}
@@ -247,7 +247,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
 
   <section class="card" aria-labelledby="h-kosten">
     <h2 id="h-kosten">Je kosten van een jaar</h2>
-    <p class="sub">Bedragen zonder btw, zoals in je boekhouding. De calculator rekent zelf de btw erbij die je niet terugkrijgt.</p>
+    <p class="sub">Bedragen zonder btw, zoals in je boekhouding. De calculator rekent zelf de btw erbij die je niet terugkrijgt. Enkel bij laden thuis vul je het bedrag met btw in.</p>
     <div class="two">
       <div class="field">
         <label class="lbl" for="afschr">Afschrijving, leasing of huur</label>
@@ -271,7 +271,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <div class="field">
         <label class="lbl" for="rente">Interesten van je lening of leasing</label>
         <div class="money"><span aria-hidden="true">€</span><input type="text" id="rente" inputmode="decimal" placeholder="bv. 400" autocomplete="off" aria-describedby="rente-hint rente-fout"></div>
-        <div class="hint" id="rente-hint">Enkel het interestdeel, niet het kapitaal.</div>
+        <div class="hint" id="rente-hint">Enkel het interestdeel van een lening of een financiële leasing, niet het kapitaal. Huur of lease je de wagen met een vaste maandprijs, dan zit de interest al in die prijs: laat dit veld dan leeg.</div>
         <div class="fout" id="rente-fout"></div>
       </div>
     </div>
@@ -282,10 +282,18 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
         <div class="fout" id="brand-fout"></div>
       </div>
       <div class="field" id="ladenWrap">
-        <label class="lbl" for="laden">Laden, thuis en onderweg</label>
-        <div class="money"><span aria-hidden="true">€</span><input type="text" id="laden" inputmode="decimal" placeholder="bv. 900" autocomplete="off" aria-describedby="laden-hint laden-fout"></div>
-        <div class="hint" id="laden-hint">Laad je thuis, tel dan de stroom die je wagen verbruikt, bv. met een aparte meter.</div>
+        <label class="lbl" for="laden">Laden onderweg, zonder btw</label>
+        <div class="money"><span aria-hidden="true">€</span><input type="text" id="laden" inputmode="decimal" placeholder="bv. 400" autocomplete="off" aria-describedby="laden-hint laden-fout"></div>
+        <div class="hint" id="laden-hint">Aan een publieke laadpaal of met een laadkaart, met een factuur op naam van je zaak. Daar zit 21% btw op.</div>
         <div class="fout" id="laden-fout"></div>
+      </div>
+    </div>
+    <div class="two">
+      <div class="field" id="ladenThuisWrap">
+        <label class="lbl" for="ladenThuis">Laden thuis, zoals je het betaalt</label>
+        <div class="money"><span aria-hidden="true">€</span><input type="text" id="ladenThuis" inputmode="decimal" placeholder="bv. 500" autocomplete="off" aria-describedby="ladenThuis-hint ladenThuis-fout"></div>
+        <div class="hint" id="ladenThuis-hint">De stroom die je wagen thuis verbruikt, bv. gemeten met een aparte meter. Vul het bedrag in met de btw erbij, zoals op je energiefactuur. Die btw krijg je niet terug.</div>
+        <div class="fout" id="ladenThuis-fout"></div>
       </div>
     </div>
   </section>
@@ -312,7 +320,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       </div>
       <div class="field">
         <label class="lbl" for="gem">Gemeentebelasting</label>
-        <div class="unit"><span aria-hidden="true">%</span><input type="text" id="gem" inputmode="decimal" value="7" autocomplete="off" aria-describedby="gem-fout"></div>
+        <div class="unit"><span aria-hidden="true">%</span><input type="text" id="gem" inputmode="decimal" value="7,2" autocomplete="off" aria-describedby="gem-fout"></div>
         <div class="fout" id="gem-fout"></div>
       </div>
     </div>
@@ -336,7 +344,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <li>De btw die je niet terugkrijgt, is een gewone autokost. Ze valt onder hetzelfde aftrekpercentage als de rest.</li>
       <li>Op je verzekering, je verkeersbelasting en je interesten staat geen btw.</li>
       <li>Ben je vrijgesteld van btw, bijvoorbeeld in de vrijstellingsregeling voor kleine ondernemingen, dan krijg je niets terug. De volledige btw telt dan als autokost.</li>
-      <li>Alle bedragen die je invult, zijn zonder btw. De calculator rekent met 21% btw.</li>
+      <li>De bedragen die je invult, zijn zonder btw. De calculator rekent met 21% btw. Enkel laden thuis vul je in met de btw erbij: die stroom staat op je eigen energiefactuur, en die btw krijg je niet terug.</li>
     </ul>
   </details>
 
@@ -471,8 +479,9 @@ function formatteer(id){
 /* ---------- de fiscale regels (zelfde functie in autokosten/vennootschap/) ----------
    geeft per inkomstenjaar het aftrekpercentage voor de autokosten, de brandstof, het laden en de interesten */
 function isPhev(a){ return a === 'phb' || a === 'phd'; }
+function isDiesel(a){ return a === 'd' || a === 'hyd' || a === 'phd'; }   /* ook hybrides op diesel krijgen coëfficiënt 1 */
 function gram(aandr, co2){
-  var c = CONFIG.aftrek.coef, k = aandr === 'd' ? c.d : (aandr === 'cng' ? c.cng : c.standaard);
+  var c = CONFIG.aftrek.coef, k = isDiesel(aandr) ? c.d : (aandr === 'cng' ? c.cng : c.standaard);
   return Math.round((1.2 - 0.005 * k * co2) * 1000) / 1000;
 }
 function uitJaar(tabel, jaar){
@@ -534,7 +543,7 @@ function zetRegels(){
     '<li><b>Wagens met uitstoot besteld vanaf 2026</b> zijn niet meer aftrekbaar, met een uitzondering voor plug in hybrides in een eenmanszaak.</li>' +
     '<li><b>Elektrische wagens</b> zijn 100% aftrekbaar als je ze voor 2027 bestelt. Bestel je later, dan is het 95% (2027), 90% (2028), 82,5% (2029), 75% (2030) en 67,5% (vanaf 2031), voor de hele looptijd. Laden volgt hetzelfde percentage.</li>' +
     '<li><b>Plug in hybrides in een eenmanszaak</b> hebben een eigen regeling. Besteld tussen juli 2023 en eind 2025: maximum 75% (100% bij hoogstens 50 g/km), brandstof 50% in 2026, 25% in 2027 en daarna 0%, laden 100%. Besteld vanaf 2026: 120% min 0,5% × de CO2 uitstoot, met een maximum van 75% (100% in 2026 of 95% in 2027 bij hoogstens 50 g/km), 65% bij bestelling in 2028 en 57,5% in 2029. Brandstof is dan niet aftrekbaar, laden wel.</li>' +
-    '<li><b>Een valse hybride</b> heeft een kleine batterij (minder dan 0,5 kWh per 100 kg) of stoot meer dan 50 g/km uit (75 g/km voor wagens volgens de Euro 6e bis norm). Dan telt de uitstoot van dezelfde wagen met enkel een benzine of dieselmotor. Bestaat die niet, dan vermenigvuldig je de uitstoot met 2,5. Vul in dat geval die uitstoot in.</li>' +
+    '<li><b>Een valse hybride</b> heeft een kleine batterij (minder dan 0,5 kWh per 100 kg) of stoot meer dan 50 g/km uit (75 g/km voor wagens volgens de Euro 6e bis norm). Fiscaal is dat een gewone benzine of dieselwagen. Kies dan Benzine of Diesel bij de aandrijving en vul de uitstoot in van dezelfde wagen met enkel een benzine of dieselmotor. Bestaat die niet, dan vermenigvuldig je de uitstoot met 2,5.</li>' +
     '<li><b>Je beroepsdeel.</b> Enkel het deel dat je voor je zaak rijdt, is een beroepskost. Op het privédeel trek je niets af.</li>' +
     '<li><b>De besparing</b> is je aftrek × je hoogste schijf plus gemeentebelasting. Vink je de sociale bijdragen aan, dan rekent de calculator ook ' + pct(CONFIG.sociaal.pct) + ' plus beheerskosten mee. Die daling zie je pas bij de afrekening van je bijdragen.</li>';
 }
@@ -568,8 +577,9 @@ function velden(){
   $('co2Wrap').hidden = ev;
   $('brandWrap').hidden = ev;
   $('ladenWrap').hidden = !(ev || ph);
-  $('aandr-hint').textContent = ph ? 'Een plug in hybride heeft een stekker om op te laden. Rijdt je wagen enkel met de energie die hij zelf opwekt, kies dan hybride zonder stekker.' : (a === 'hyb' || a === 'hyd') ? 'Ook een mild hybride valt hieronder.' : '';
-  $('co2-hint').textContent = ph ? 'Meer dan 50 g/km (75 g/km bij Euro 6e bis) of een kleine batterij? Dan is het fiscaal een valse hybride: vul de uitstoot in van dezelfde wagen met enkel een benzine of dieselmotor.' : 'De gecombineerde WLTP waarde.';
+  $('ladenThuisWrap').hidden = !(ev || ph);
+  $('aandr-hint').textContent = ph ? 'Een plug in hybride heeft een stekker om op te laden. Rijdt je wagen enkel met de energie die hij zelf opwekt, kies dan hybride zonder stekker. Is je plug in fiscaal een valse hybride (zie bij de uitstoot), kies dan Benzine of Diesel.' : (a === 'hyb' || a === 'hyd') ? 'Ook een mild hybride valt hieronder.' : '';
+  $('co2-hint').textContent = ph ? 'Meer dan 50 g/km (75 g/km bij Euro 6e bis) of een batterij van minder dan 0,5 kWh per 100 kg? Dan is het fiscaal een valse hybride en telt hij als een gewone benzine of dieselwagen. Kies dan Benzine of Diesel bij de aandrijving en vul de uitstoot in van dezelfde wagen met enkel een benzine of dieselmotor.' : 'De gecombineerde WLTP waarde.';
 }
 
 function bereken(){
@@ -579,14 +589,14 @@ function bereken(){
   jaarNota(jaar);
   var co2 = ev ? 0 : lees('co2', 'CO2 uitstoot', 500);
   var afschr = lees('afschr', 'Afschrijving, leasing of huur'), onderh = lees('onderh', 'Onderhoud'), verz = lees('verz', 'Verzekering'), rente = lees('rente', 'Interesten');
-  var brand = ev ? 0 : lees('brand', 'Brandstof'), laden = (ev || ph) ? lees('laden', 'Laden') : 0;
+  var brand = ev ? 0 : lees('brand', 'Brandstof'), laden = (ev || ph) ? lees('laden', 'Laden onderweg') : 0, ladenThuis = (ev || ph) ? lees('ladenThuis', 'Laden thuis') : 0;
   var beroeps = lees('beroeps', 'Beroepsgebruik', 100), gem = lees('gem', 'Gemeentebelasting', 12);
   if(fouten.length) return toonFouten();
   var bj = bestelJaar(best);
   if(/^\d{4}$/.test(best) && bj > jaar){ fouten.push('Wanneer bestelde je de wagen: je rekent voor ' + jaar + ', maar je bestelt pas in ' + bj + '. Kies een later jaar of een andere bestelling.'); return toonFouten(); }
   if(!ev && co2 === null) return toonLeeg('Vul de CO2 uitstoot van je wagen in. Zonder uitstoot kan de calculator je aftrekpercentage niet berekenen.');
   if(!ev && co2 === 0){ zetFout('co2', 'Een wagen met een verbrandingsmotor stoot altijd iets uit. Kies elektrisch als je wagen niets uitstoot.'); fouten.push('CO2 uitstoot'); return toonFouten(); }
-  var totaalIn = (afschr||0) + (onderh||0) + (verz||0) + (rente||0) + (brand||0) + (laden||0);
+  var totaalIn = (afschr||0) + (onderh||0) + (verz||0) + (rente||0) + (brand||0) + (laden||0) + (ladenThuis||0);
   if(beroeps === null || totaalIn === 0) return toonLeeg('Vul je kosten van een jaar en je beroepsgebruik in. Dan zie je hier meteen hoeveel je mag aftrekken.');
   if(beroeps === 0){ zetFout('beroeps', 'Rij je helemaal niet voor je zaak, dan is niets aftrekbaar. Vul een percentage groter dan 0 in.'); fouten.push('Beroepsgebruik'); return toonFouten(); }
 
@@ -595,7 +605,7 @@ function bereken(){
   var r = btwPlicht() ? Math.min(b, CONFIG.btwMax) : 0;
   function nietTerug(x){ return x * B * (1 - r); }
   var kAuto = (afschr||0) + (onderh||0) + (verz||0) + nietTerug((afschr||0) + (onderh||0));
-  var kBrand = (brand||0) + nietTerug(brand||0), kLaden = (laden||0) + nietTerug(laden||0), kRente = rente || 0;
+  var kBrand = (brand||0) + nietTerug(brand||0), kLaden = (laden||0) + nietTerug(laden||0) + (ladenThuis||0), kRente = rente || 0;   /* laden thuis: met btw ingevuld, geen btw terug */
   var totaal = kAuto + kBrand + kLaden + kRente;
   var btwTerug = ((afschr||0) + (onderh||0) + (brand||0) + (laden||0)) * B * r;
   var posten = [
@@ -613,12 +623,16 @@ function bereken(){
 
   /* advies */
   var naam = NAMEN[aandr], advies;
-  var volgend = jaar < CONFIG.laatsteJaar ? regels(VORM, aandr, co2 || 0, best, jaar + 1).auto : R.auto;
+  /* volgend jaar: verschil in aftrek over alle posten (wagen, brandstof, laden) */
+  var Rv = jaar < CONFIG.laatsteJaar ? regels(VORM, aandr, co2 || 0, best, jaar + 1) : R, volgend = Rv.auto;
+  var sleutel = { 'Autokosten': 'auto', 'Brandstof': 'brandstof', 'Laden': 'laden', 'Interesten': 'rente' }, verliesVolgend = 0;
+  posten.forEach(function(x){ var pv = Rv[sleutel[x.n]]; verliesVolgend += x.k * b * (x.p - (pv === null ? 0 : pv)); });
+  var brandDaalt = R.brandstof !== null && Rv.brandstof !== null && Rv.brandstof < R.brandstof - 0.0005 && (brand||0) > 0;
   var nieuwJaar = Math.min(Math.max(HUIDIG, 2026), 2031), evNu = uitJaar(CONFIG.aftrek.elektrisch, nieuwJaar);
   if(R.auto === 0 && !ev){
     advies = '<b>Je autokosten zijn in ' + jaar + ' niet meer aftrekbaar.</b> ' + (R.regime === 'nul' ? 'Een ' + naam + ' die je vanaf 2026 bestelt, is fiscaal een privékost.' : 'De afbouw voor wagens met uitstoot die je tussen juli 2023 en eind 2025 bestelde, is voorbij.') + ' Een elektrische wagen die je in ' + nieuwJaar + ' bestelt, is nog ' + pct(evNu) + ' aftrekbaar.';
-  } else if(volgend < R.auto - 0.0005){
-    advies = '<b>Volgend jaar daalt je aftrek naar ' + pct(volgend) + '.</b> Dat kost je bij dezelfde kosten ongeveer ' + eur0((R.auto - volgend) * kAuto * b * voet) + ' extra belastingen. Denk dus op tijd na over je volgende wagen.';
+  } else if((volgend < R.auto - 0.0005 || brandDaalt) && verliesVolgend * voet >= 1){
+    advies = '<b>' + (volgend < R.auto - 0.0005 ? 'Volgend jaar daalt je aftrek naar ' + pct(volgend) + (brandDaalt ? ', en je brandstof naar ' + pct(Rv.brandstof) : '') : 'Volgend jaar daalt de aftrek van je brandstof naar ' + pct(Rv.brandstof)) + '.</b> Dat kost je bij dezelfde kosten ongeveer ' + eur0(verliesVolgend * voet) + ' extra belastingen. Denk dus op tijd na over je volgende wagen.';
   } else if(ev){
     advies = '<b>Je elektrische wagen blijft ' + pct(R.auto) + ' aftrekbaar</b> zolang je hem hebt. Dat percentage ligt vast op het moment van je bestelling.';
   } else {
@@ -635,7 +649,8 @@ function bereken(){
     '<div class="kpi"><div class="k">Wat je bespaart, ongeveer</div><div class="v">' + eur0(besparing) + '</div><div class="k">belastingen' + (s ? ' en sociale bijdragen' : '') + ' per jaar</div></div>' +
     '</div>';
   if(b > CONFIG.grensBeroeps) h += '<div class="note">Je rijdt ' + pct(b) + ' voor je zaak. Dat is veel. Kan je dat tonen met een rittenlijst als de fiscus ernaar vraagt?</div>';
-  if(ph && co2 > CONFIG.aftrek.phevOud.laag && co2 <= 75) h += '<div class="note">Je plug in hybride stoot ' + getal(co2) + ' g/km uit. Is hij niet gekeurd volgens de Euro 6e bis norm, dan is hij fiscaal een valse hybride. Vul dan de uitstoot in van dezelfde wagen met enkel een benzine of dieselmotor.</div>';
+  if(ph && co2 > CONFIG.aftrek.phevOud.laag && co2 <= 75) h += '<div class="note">Je plug in hybride stoot ' + getal(co2) + ' g/km uit. Is hij niet gekeurd volgens de Euro 6e bis norm, dan is hij fiscaal een valse hybride en telt hij als een gewone benzine of dieselwagen. Kies dan Benzine of Diesel bij de aandrijving en vul de uitstoot in van dezelfde wagen met enkel een benzine of dieselmotor.</div>';
+  if(ph && co2 > 75) h += '<div class="note">Je plug in hybride stoot meer dan 75 g/km uit. Dan is hij fiscaal een valse hybride en telt hij als een gewone benzine of dieselwagen. Kies dan Benzine of Diesel bij de aandrijving en vul de uitstoot in van dezelfde wagen met enkel een benzine of dieselmotor.</div>';
   if(R.regime === 'phev-nieuw' && (brand||0) > 0) h += '<div class="note">De brandstof van een plug in hybride die je vanaf 2026 bestelt, is niet aftrekbaar. Laad dus zo veel mogelijk: dat is wel aftrekbaar.</div>';
 
   /* lange uitleg */
@@ -657,7 +672,7 @@ function bereken(){
   }
   h += '</table></div>';
   h += '<div class="tip">Je bespaart ongeveer ' + pct(voet) + ' op elke euro die je aftrekt: je hoogste schijf van ' + pct(parseFloat($('tarief').value), 0) + ' plus ' + pct(g) + ' gemeentebelasting' + (s ? ', en je sociale bijdragen van ' + pct(CONFIG.sociaal.pct) + ' plus beheerskosten' : '') + '.</div>';
-  h += '<div class="tip">De kosten in de tabel zijn zonder btw, plus de btw die je niet terugkrijgt. ' + (btwPlicht() ? 'Je krijgt ' + pct(r) + ' van de btw op je wagen, je brandstof en je laden terug: je beroepsgebruik, met een maximum van 50%. De rest van de btw telt mee als autokost.' : 'Je bent vrijgesteld van btw, dus de volledige btw van 21% telt mee als autokost.') + ' Op verzekering en interesten staat geen btw.</div>';
+  h += '<div class="tip">De kosten in de tabel zijn zonder btw, plus de btw die je niet terugkrijgt. ' + (btwPlicht() ? 'Je krijgt ' + pct(r) + ' van de btw op je wagen, je brandstof en je laden onderweg terug: je beroepsgebruik, met een maximum van 50%. De rest van de btw telt mee als autokost.' : 'Je bent vrijgesteld van btw, dus de volledige btw van 21% telt mee als autokost.') + ' Op verzekering en interesten staat geen btw. Laden thuis telt mee zoals je het invulde, met de btw erbij.</div>';
   h += '<div class="tip">Interesten zijn volgens de vakbronnen volledig aftrekbaar, ook als je wagen zelf weinig of niet aftrekbaar is. Laat dat bevestigen door je boekhouder.</div>';
   h += '</details>';
   /* afdrukversie: je gegevens */
@@ -671,8 +686,8 @@ function bereken(){
   toon(h, 'Aftrekbaar in ' + jaar + ': ' + eur0(aftrekbaar) + ' per jaar, aftrekpercentage ' + pct(R.auto) + '.');
 }
 
-var VOORBEELD = { aandr: 'b', best: 'h2', co2: '130', jaar: String(Math.min(Math.max(HUIDIG, CONFIG.eersteJaar), CONFIG.laatsteJaar)), afschr: '6.000', onderh: '900', verz: '1.200', rente: '400', brand: '2.400', laden: '', beroeps: '70', tarief: '0.45', gem: '7', sociaal: true, btwp: 'ja' };
-var STANDAARD = { aandr: 'e', best: String(Math.min(Math.max(HUIDIG, 2026), 2031)), co2: '', jaar: String(Math.min(Math.max(HUIDIG, CONFIG.eersteJaar), CONFIG.laatsteJaar)), afschr: '', onderh: '', verz: '', rente: '', brand: '', laden: '', beroeps: '', tarief: '0.45', gem: '7', sociaal: true, btwp: 'ja' };
+var VOORBEELD = { aandr: 'b', best: 'h2', co2: '130', jaar: String(Math.min(Math.max(HUIDIG, CONFIG.eersteJaar), CONFIG.laatsteJaar)), afschr: '6.000', onderh: '900', verz: '1.200', rente: '400', brand: '2.400', laden: '', ladenThuis: '', beroeps: '70', tarief: '0.45', gem: '7,2', sociaal: true, btwp: 'ja' };
+var STANDAARD = { aandr: 'e', best: String(Math.min(Math.max(HUIDIG, 2026), 2031)), co2: '', jaar: String(Math.min(Math.max(HUIDIG, CONFIG.eersteJaar), CONFIG.laatsteJaar)), afschr: '', onderh: '', verz: '', rente: '', brand: '', laden: '', ladenThuis: '', beroeps: '', tarief: '0.45', gem: '7,2', sociaal: true, btwp: 'ja' };
 function zet(w){
   Object.keys(w).forEach(function(id){
     if(id === 'btwp'){ Array.prototype.forEach.call(document.querySelectorAll('input[name=btwp]'), function(x){ x.checked = x.value === w.btwp; }); return; }
