@@ -22,9 +22,9 @@
 @font-face{font-family:'Outfit';src:url('../fonts/outfit-800.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
 :root{
   /* brandingpalet (00 Kern/05-merk-en-huisstijl.md): Ivory, Soft Ember, Sky, Rouge, Ember, Midnight, Fuchsia */
-  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#9a2344;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#c81f73;
-  --sky-zacht:#eef1fa;--midnight-donker:#4a5a8f;
-  --ink:#2b1d22;--muted:#6f565d;--line:#f1dccd;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
+  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#e72687;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#bb2d53;
+  --sky-zacht:#fef0e6;--midnight-donker:#bb2d53;
+  --ink:#2b1d22;--muted:#6f565d;--line:#fac196;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--creme);color:var(--ink);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.55;font-weight:400}
@@ -33,9 +33,9 @@ b,strong{font-weight:700}
 a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--lila);outline-offset:2px}
 .terug{display:inline-block;color:var(--bordeaux);font-weight:600;font-size:14.5px;text-decoration:none;margin:0 0 12px;padding:4px 0}
 .terug:hover{text-decoration:underline}
-.hero{background:linear-gradient(180deg,var(--lila-licht) 0%,#dcc3c8 55%,var(--perzik) 100%);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
+.hero{background:var(--perzik);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
 .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bordeaux);font-weight:700;margin:0 0 10px}
-h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--bordeaux);margin:0 0 12px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--ink);margin:0 0 12px}
 .hero-note{margin:14px 0 0;font-size:13.5px;font-weight:600;color:var(--bordeaux)}
 .intro{margin:0;font-size:16.5px}
 .card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:24px 22px;margin-bottom:18px}
@@ -46,15 +46,15 @@ label.lbl,.lbl{display:block;font-weight:600;font-size:15px;margin:0 0 7px}
 .hint{font-size:13.5px;color:var(--muted);margin-top:6px}
 .fout{font-size:13.5px;color:var(--bordeaux);font-weight:700;margin-top:6px}
 .fout:empty{display:none}
-select,input[type=text],input[type=date],input[type=search]{width:100%;font:inherit;color:var(--ink);background:#fffaf6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
+select,input[type=text],input[type=date],input[type=search]{width:100%;font:inherit;color:var(--ink);background:#fef0e6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
 select:focus,input:focus{border-color:var(--lila);box-shadow:0 0 0 3px rgba(147,163,212,.25)}
-input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
+input[aria-invalid=true]{border-color:var(--bordeaux);background:#fef0e6}
 input.num{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .btn{display:inline-flex;align-items:center;gap:6px;background:var(--bordeaux);color:var(--creme);border:0;border-radius:999px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;transition:background .15s;min-height:44px}
 .btn:hover{background:var(--bordeaux-donker)}
 .btn.ghost{background:transparent;color:var(--bordeaux);border:1.5px solid var(--bordeaux)}
-.btn.ghost:hover{background:#fff1f4}
+.btn.ghost:hover{background:#fef0e6}
 .btn.licht{background:var(--creme);color:var(--bordeaux)}
 .btn.licht:hover{background:#fff}
 .btn.klein{font-size:14px;padding:8px 14px;min-height:40px}
@@ -84,16 +84,16 @@ input.num{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .drie{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .land .tarief{margin:-2px 0 10px}
 /* resultaat */
-.result{background:var(--bordeaux);color:var(--creme);box-shadow:0 14px 34px rgba(185,44,82,.25)}
+.result{background:var(--bordeaux);color:var(--creme);box-shadow:0 14px 34px rgba(187,45,83,.25)}
 .result h2{color:var(--creme)}
-.result .label{font-size:14px;font-weight:600;color:rgba(254,239,229,.85);margin:0}
+.result .label{font-size:14px;font-weight:600;color:rgba(254,240,230,.85);margin:0}
 .big{font-size:clamp(34px,8vw,50px);line-height:1.05;margin:6px 0 4px;font-variant-numeric:tabular-nums;color:var(--creme)}
-.lead{font-size:16px;margin:0 0 6px;color:rgba(254,239,229,.92)}
+.lead{font-size:16px;margin:0 0 6px;color:rgba(254,240,230,.92)}
 .advies{background:var(--creme);color:var(--ink);border-radius:14px;padding:14px 16px;margin:16px 0 0;font-size:16px;border-left:6px solid var(--roze)}
 .advies b{color:var(--bordeaux)}
 .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
 .kpi{background:rgba(255,255,255,.1);border-radius:14px;padding:13px}
-.kpi .k{font-size:13px;color:rgba(254,239,229,.85);font-weight:500}
+.kpi .k{font-size:13px;color:rgba(254,240,230,.85);font-weight:500}
 .kpi .v{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums}
 /* elk kerncijfer in een eigen merkkleur */
 .kpis .kpi:nth-child(1){background:var(--lila-licht);color:var(--ink)}
@@ -101,7 +101,7 @@ input.num{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .kpis .kpi:nth-child(3){background:var(--roze);color:#fff}
 .kpis .kpi:nth-child(1) .k,.kpis .kpi:nth-child(2) .k{color:var(--ink);opacity:.8}
 .kpis .kpi:nth-child(3) .k{color:#fff;opacity:.9}
-.note{border-radius:14px;padding:12px 15px;font-size:14.5px;margin:10px 0 0;background:rgba(249,193,149,.2);border-left:4px solid var(--perzik)}
+.note{border-radius:14px;padding:12px 15px;font-size:14.5px;margin:10px 0 0;background:rgba(250,193,150,.2);border-left:4px solid var(--perzik)}
 .tip{border-radius:14px;padding:12px 15px;font-size:14.5px;margin:10px 0 0;background:rgba(255,255,255,.1);border-left:4px solid var(--lila-licht)}
 .result a{color:var(--creme)}
 .result-knoppen{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
@@ -115,8 +115,8 @@ input.num{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .stappen .t{font-weight:700;font-size:15.5px;margin-bottom:4px}
 .stappen .r{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
 .stappen .r b{font-variant-numeric:tabular-nums;white-space:nowrap}
-.stappen .r.tot{border-top:1px solid rgba(254,239,229,.35);margin-top:4px;padding-top:7px;font-weight:700}
-.leeg-staat{font-size:16px;margin:4px 0 0;color:rgba(254,239,229,.92)}
+.stappen .r.tot{border-top:1px solid rgba(254,240,230,.35);margin-top:4px;padding-top:7px;font-weight:700}
+.leeg-staat{font-size:16px;margin:4px 0 0;color:rgba(254,240,230,.92)}
 .foutlijst{background:var(--creme);color:var(--ink);border-radius:14px;padding:12px 16px;margin:12px 0 0;font-size:15px}
 .foutlijst ul{margin:6px 0 0;padding-left:20px}
 .foutlijst a{color:inherit}
@@ -152,11 +152,11 @@ details.uitleg:nth-of-type(3n){border-left-color:var(--lila-licht)}
 .tr:hover{transform:translateY(-3px)}
 .tr.oranje{background:var(--oranje)}
 .tr.bordeaux{background:var(--bordeaux)}
-.tr .voor{display:inline-block;align-self:flex-start;background:rgba(254,239,229,.22);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:600;margin-bottom:12px}
+.tr .voor{display:inline-block;align-self:flex-start;background:rgba(254,240,230,.22);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:600;margin-bottom:12px}
 .tr h3{font-size:22px;line-height:1.1;margin:0 0 8px}
 .tr p{margin:0 0 18px;font-size:15px;line-height:1.5;flex:1}
 .tr .go{align-self:flex-start;background:var(--creme);color:var(--bordeaux);font-weight:700;border-radius:999px;padding:9px 16px;font-size:14.5px}
-.vraag{margin-top:22px;padding-top:18px;border-top:1px solid rgba(254,239,229,.25);text-align:center}
+.vraag{margin-top:22px;padding-top:18px;border-top:1px solid rgba(254,240,230,.25);text-align:center}
 .vraag p{margin:0;font-size:clamp(19px,4.5vw,23px);line-height:1.25;color:var(--creme)}
 .naar-trajecten{display:block;width:100%;text-align:center;background:var(--roze);color:#fff;border:0;font:inherit;font-weight:700;font-style:italic;border-radius:999px;padding:15px 20px;margin-top:14px;cursor:pointer;transition:background .15s}
 .naar-trajecten:hover{background:var(--roze-donker)}
@@ -201,7 +201,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <li><b>Kies voor wie je rekent.</b> Voor jezelf als bedrijfsleider of voor een werknemer. Heb je een eenmanszaak, dan zegt de calculator je wat je in de plaats doet.</li>
       <li><b>Vul per reis in wanneer je vertrok en terugkwam</b>, en naar welk land. Elke kalenderdag telt, ook de dag van vertrek en die van terugkeer.</li>
       <li><b>Ging je naar meer dan één land?</b> Voeg het land toe en zeg hoeveel nachten je er sliep. De calculator verdeelt de dagen zelf.</li>
-      <li><b>Vul in wat al betaald was.</b> Een middagmaal of avondmaal dat je vennootschap, je klant of de organisator betaalde, gaat er een stuk af. Je ontbijt in het hotel niet.</li>
+      <li><b>Vul in wat al betaald was.</b> Een middagmaal of avondmaal dat je vennootschap, je klant of de organisator betaalde, gaat er een stuk af. Je ontbijt in het hotel niet. Zat het avondmaal in je hotelprijs, vink dan halfpension aan.</li>
       <li><b>Betaalde je zelf je hotel?</b> Vul het bedrag van de factuur in. Dat komt bovenop de dagvergoeding.</li>
       <li><b>Druk je onkostennota af</b> of bewaar ze als pdf. Teken ze en steek ze samen met je hotelfacturen bij je boekhouding.</li>
     </ol>
@@ -216,7 +216,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
 
   <section class="card" aria-labelledby="h-wie">
     <h2 id="h-wie">Voor wie reken je?</h2>
-    <p class="sub">De regels zijn dezelfde voor jou als bedrijfsleider en voor je werknemers.</p>
+    <p class="sub">De dagbedragen zijn dezelfde voor jou als bedrijfsleider en voor je werknemers. Bij het hotel verschilt het: voor een werknemer betaal je RSZ op het deel boven het plafond van het land.</p>
     <div class="field">
       <label class="lbl" for="wie">Wie gaat op reis?</label>
       <select id="wie">
@@ -229,6 +229,18 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <label class="lbl" for="naam">Naam op de onkostennota (niet verplicht)</label>
       <input type="text" id="naam" placeholder="bv. An Peeters" autocomplete="off" maxlength="80">
       <div class="hint">Komt enkel op je afdruk. De calculator bewaart of verstuurt niets.</div>
+    </div>
+    <div class="field" id="mcWrap">
+      <label class="lbl" for="mcDagen">Dagen in het buitenland waarop je toch een maaltijdcheque kreeg</label>
+      <input type="text" class="num" id="mcDagen" value="0" inputmode="numeric" autocomplete="off" aria-describedby="mcDagen-hint mcDagen-fout">
+      <div class="hint" id="mcDagen-hint">Krijg je voor een reisdag ook een maaltijdcheque, dan gaat het deel dat de vennootschap betaalt van de dagvergoeding af. Zo vergoedt ze dezelfde maaltijd niet twee keer.</div>
+      <div class="fout" id="mcDagen-fout"></div>
+    </div>
+    <div class="field" id="mcBedragWrap">
+      <label class="lbl" for="mcBedrag">Deel van de vennootschap per maaltijdcheque</label>
+      <input type="text" class="num" id="mcBedrag" value="6,91" inputmode="decimal" autocomplete="off" aria-describedby="mcBedrag-hint mcBedrag-fout">
+      <div class="hint" id="mcBedrag-hint">Meestal € 6,91. Het juiste bedrag staat op je loonbrief of bij je sociaal secretariaat.</div>
+      <div class="fout" id="mcBedrag-fout"></div>
     </div>
   </section>
 
@@ -247,12 +259,14 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
   <details class="uitleg">
     <summary>Wanneer mag je een buitenlandse dagvergoeding geven?</summary>
     <ul>
+      <li>Je <b>werkt normaal in België</b> en gaat af en toe op dienstreis naar het buitenland. Werk je vast in het buitenland, dan gelden andere regels.</li>
       <li>Je reist <b>voor je werk</b> naar het buitenland: naar een klant, een leverancier, een beurs, een opleiding. Blijf je achteraf een paar dagen langer voor jezelf, dan tellen die dagen niet.</li>
       <li><b>Elke kalenderdag telt volledig</b>, ook de dag van vertrek en de dag van terugkeer. Ook een dagje heen en terug geeft recht op het volledige bedrag, hoe kort je ook weg was. Zo is het sinds 1 januari 2025.</li>
       <li>Ben je <b>meer dan 30 dagen</b> na elkaar in het buitenland, dan gelden voor de hele reis lagere bedragen. De calculator kiest dat zelf.</li>
       <li>Reis je door <b>meer dan één land</b>, dan telt voor elke dag het land waar je de nacht voordien sliep. De dag van vertrek telt voor je eerste land.</li>
-      <li>Betaalde <b>iemand anders al een maaltijd</b>, dan gaat er een deel van het dagbedrag af: 35% voor een middagmaal, 45% voor een avondmaal en 20% als ook je kleine kosten ter plaatse (lokaal vervoer, drankjes, fooien) al betaald waren. Voor het ontbijt gaat er niets af.</li>
-      <li>Je <b>hotel</b> zit niet in de dagvergoeding. Je vennootschap betaalt de echte kost terug op basis van de factuur, net als je ticket voor het vliegtuig of de trein. De plafonds voor hotels in de landenlijst gelden voor ambtenaren en zijn geen grens voor jou, maar ze zijn een goed ijkpunt.</li>
+      <li>Betaalde <b>iemand anders al een maaltijd</b>, dan gaat er een deel van het dagbedrag af: 35% voor een middagmaal, 45% voor een avondmaal en 20% als ook je kleine kosten ter plaatse (lokaal vervoer, drankjes, fooien) al betaald waren. Voor het ontbijt gaat er niets af. Zat het avondmaal in je hotelprijs (halfpension), dan telt dat ook als een betaald avondmaal.</li>
+      <li>Kreeg je voor een reisdag ook een <b>maaltijdcheque</b>, dan gaat het deel dat je vennootschap betaalt van de dagvergoeding af.</li>
+      <li>Je <b>hotel</b> zit niet in de dagvergoeding. Je vennootschap betaalt de echte kost terug op basis van de factuur, net als je ticket voor het vliegtuig of de trein. Voor de fiscus is het plafond per land in de landenlijst geen grens, voor jou als bedrijfsleider en ook voor werknemers. Voor de RSZ wel: betaalt je vennootschap een werknemer meer terug dan het plafond per nacht, dan is het deel erboven loon waarop RSZ verschuldigd is. Voor jou als bedrijfsleider speelt de RSZ niet, maar het plafond blijft een goed ijkpunt als de fiscus vraagt waarom je hotel zo duur was.</li>
       <li>De dagvergoeding is <b>vrij van belastingen</b> en voor werknemers sinds 1 januari 2025 ook vrij van RSZ volgens dezelfde regels. Je vennootschap trekt ze volledig af. Ze komt op je fiche 281.20 (voor werknemers de 281.10) bij de kosten eigen aan de werkgever.</li>
     </ul>
   </details>
@@ -290,7 +304,10 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
      https://blog.forumforthefuture.be/nl/article/circulaire-2025c70-over-forfaitaire-verblijfsvergoedingen-voor-buitenlandse-dienstreizen-en-voor-beroepsmatige-verblijven-in-het-buitenland-van-meer-dan-30-dagen/28979
      https://www.practicali.be/blog/buitenlandse-dienstreizen-administratieve-versoepelingen-vanaf-01012025
    - Verminderingen 35% middagmaal, 45% avondmaal, 20% kleine uitgaven, ontbijt 0%; hotel en vervoer apart tegen
-     werkelijke kost; kolom maximum logement geldt niet voor de privésector; alternatief forfait 37,18 per dag:
+     werkelijke kost; kolom maximum logement geldt fiscaal niet voor de privésector, maar WEL voor de RSZ
+     (RSZ-instructies 2026/1 en 2026/3: verblijfskosten "begrensd door het per land vastgestelde maximumbedrag"):
+     het deel boven het plafond per nacht is voor werknemers loon. Maaltijdcheque op een reisdag: werkgeversdeel
+     gaat van het forfait af (Partena, Vlaamse overheid). Alternatief forfait 37,18 per dag:
      https://www.securex.be/nl/lex4you/werkgever/nieuws/dienstreizen-naar-het-buitenland-alles-wat-je-moet-weten
      https://blog.forumforthefuture.be/nl/article/circulaire-2023c61-over-forfaitaire-verblijfsvergoedingen-voor-buitenlandse-dienstreizen-en-voor-beroepsmatige-verblijven-in-het-buitenland-van-meer-dan-30-dagen/19260
    - RSZ volgt de fiscus sinds 1/1/2025 (voorlopige RSZ-instructie van 22/12/2025):
@@ -644,7 +661,7 @@ tekenLandentabel('');
 $('zoekLand').addEventListener('input', function(){ tekenLandentabel(this.value); });
 
 /* ---------- reizen ---------- */
-function nieuwLand(d){ volgnr++; d = d || {}; return { id: volgnr, land: d.land || '', nachten: d.nachten || '', middag: d.middag != null ? d.middag : '0', avond: d.avond != null ? d.avond : '0', klein: d.klein != null ? d.klein : '0', hotel: d.hotel || '' }; }
+function nieuwLand(d){ volgnr++; d = d || {}; return { id: volgnr, land: d.land || '', nachten: d.nachten || '', middag: d.middag != null ? d.middag : '0', avond: d.avond != null ? d.avond : '0', klein: d.klein != null ? d.klein : '0', hp: !!d.hp, hotel: d.hotel || '' }; }
 function nieuweReis(d){ volgnr++; d = d || {}; return { id: volgnr, vertrek: d.vertrek || '', terug: d.terug || '', waar: d.waar || '', landen: (d.landen && d.landen.length ? d.landen : [{}]).map(nieuwLand) }; }
 
 function tekenReizen(){
@@ -672,6 +689,7 @@ function tekenReizen(){
           '<div class="field"><label class="lbl" for="' + q + 'a">Avondmalen</label><input type="text" class="num" id="' + q + 'a" data-landveld="avond" value="' + esc(l.avond) + '" inputmode="numeric" autocomplete="off" aria-describedby="' + q + 'a-fout"><div class="fout" id="' + q + 'a-fout"></div></div>' +
           '<div class="field"><label class="lbl" for="' + q + 'k">Kleine kosten (dagen)</label><input type="text" class="num" id="' + q + 'k" data-landveld="klein" value="' + esc(l.klein) + '" inputmode="numeric" autocomplete="off" aria-describedby="' + q + 'k-hint ' + q + 'k-fout"><div class="hint" id="' + q + 'k-hint">Dagen waarop je lokaal vervoer, drankjes en fooien al betaald waren.</div><div class="fout" id="' + q + 'k-fout"></div></div>' +
         '</div>' +
+        '<div class="field"><label style="display:flex;gap:8px;align-items:flex-start;font-weight:500;cursor:pointer"><input type="checkbox" id="' + q + 'hp" data-landveld="hp"' + (l.hp ? ' checked' : '') + ' style="width:auto;margin-top:4px"> <span>Halfpension: het avondmaal zat in de hotelprijs</span></label><div class="hint">Dan telt elke nacht in dit land als een betaald avondmaal. Tel bij Avondmalen hierboven dan enkel de andere avondmalen die al betaald waren.</div></div>' +
         '<div class="field"><label class="lbl" for="' + q + 'h">Hotel dat je zelf betaalde, totaal (niet verplicht)</label><input type="text" class="num" id="' + q + 'h" data-landveld="hotel" value="' + esc(l.hotel) + '" inputmode="decimal" placeholder="€ 0" autocomplete="off" aria-describedby="' + q + 'h-hint ' + q + 'h-fout"><div class="hint" id="' + q + 'h-hint">Bedrag van de factuur, ontbijt inbegrepen. Betaalde je vennootschap het hotel rechtstreeks, laat dit dan leeg.</div><div class="fout" id="' + q + 'h-fout"></div></div>' +
         '</div></div>';
     });
@@ -687,11 +705,15 @@ function zoekLandIn(id){ for(var i = 0; i < reizen.length; i++){ for(var j = 0; 
 $('reizen').addEventListener('input', function(e){
   var t = e.target, rv = t.getAttribute('data-reisveld'), lv = t.getAttribute('data-landveld');
   if(rv){ var r = zoekReis(parseInt(t.closest('.rit').getAttribute('data-reis'),10)); if(r) r[rv] = t.value; }
-  else if(lv){ var l = zoekLandIn(parseInt(t.closest('.land').getAttribute('data-land'),10)); if(l) l[lv] = t.value; }
+  else if(lv){ var l = zoekLandIn(parseInt(t.closest('.land').getAttribute('data-land'),10)); if(l) l[lv] = t.type === 'checkbox' ? t.checked : t.value; }
   else return;
   bereken();
 });
-$('reizen').addEventListener('change', function(e){ if(e.target.getAttribute('data-reisveld') || e.target.getAttribute('data-landveld')) bereken(); });
+$('reizen').addEventListener('change', function(e){
+  var t = e.target;
+  if(t.type === 'checkbox' && t.getAttribute('data-landveld')){ var l = zoekLandIn(parseInt(t.closest('.land').getAttribute('data-land'),10)); if(l) l[t.getAttribute('data-landveld')] = t.checked; }
+  if(t.getAttribute('data-reisveld') || t.getAttribute('data-landveld')) bereken();
+});
 /* bedrag netjes zetten bij het verlaten van het veld */
 $('reizen').addEventListener('focusout', function(e){
   var t = e.target; if(t.getAttribute('data-landveld') !== 'hotel') return;
@@ -721,7 +743,8 @@ function zetFout(id, tekst){
 /* ---------- berekenen ---------- */
 function bereken(){
   var wie = $('wie').value, ez = wie === 'ez';
-  $('kaartReis').hidden = ez; $('naamWrap').hidden = ez;
+  $('kaartReis').hidden = ez; $('naamWrap').hidden = ez; $('mcWrap').hidden = ez;
+  $('mcBedragWrap').hidden = ez || !(leesAantal($('mcDagen').value) > 0);
   $('heroNote').textContent = 'Landenlijst van ' + datumLang(CONFIG.lijstVanaf) + ', zoals de fiscus ze aanvaardt. Deze calculator vervangt geen persoonlijk advies.';
   $('disclaimer').textContent = 'Deze calculator geeft de maximale bedragen die de fiscus aanvaardt voor dienstreizen naar het buitenland, volgens de landenlijst van de FOD Buitenlandse Zaken (' + CONFIG.lijstNaam + '). Hij houdt geen rekening met je persoonlijke situatie en vervangt geen advies van je boekhouder. Bedragen laatst nagekeken op ' + CONFIG.gecontroleerd + '.';
   if(ez){ toonEenmanszaak(); return; }
@@ -743,7 +766,7 @@ function toonEenmanszaak(){
 function wieTekst(wie){ return wie === 'wn' ? 'je werknemer' : 'jou'; }
 
 function berekenReizen(wie){
-  var fouten = [], res = [], toekomst = false, laag = [], boven = [], lang = false;
+  var fouten = [], res = [], toekomst = false, laag = [], boven = [], lang = false, geenPlafond = false;
   reizen.forEach(function(r, i){
     var p = 'r' + r.id, nr = i + 1;
     zetFout(p + 'v',''); zetFout(p + 't',''); $(p + 'duur').textContent = '';
@@ -800,6 +823,13 @@ function berekenReizen(wie){
         if(ok && x.dagen && v > x.dagen){ fout(id, 'Dat zijn er meer dan je dagen in dit land (' + x.dagen + ').', 'meer ' + (s === 'klein' ? 'dagen met kleine kosten' : s + 'malen') + ' dan dagen in het land.'); ok = false; return; }
         x[s] = v;
       });
+      /* halfpension: elke nacht in dit land is een betaald avondmaal */
+      x.hpAvond = 0;
+      if(ok && l.hp && x.nachten > 0){
+        var extra = Math.min(x.nachten, x.dagen - x.avond);
+        if(extra < x.nachten){ fout(q + 'a', 'Met halfpension komen er ' + mv(x.nachten, 'avondmaal', 'avondmalen') + ' bij. Samen zijn dat er meer dan je dagen in dit land (' + x.dagen + '). Tel hier enkel de andere avondmalen.', 'te veel avondmalen samen met halfpension.'); ok = false; }
+        else { x.hpAvond = x.nachten; x.avond += x.nachten; }
+      }
       var hb = leesBedrag(l.hotel);
       x.hotel = 0;
       if(hb !== null && (isNaN(hb) || hb < 0)){ fout(q + 'h', hb < 0 ? 'Een hotelkost kan niet negatief zijn.' : 'Vul een bedrag in, bijvoorbeeld 540 of 1.250,50.', 'vul de hotelkost in als bedrag.'); ok = false; }
@@ -808,7 +838,7 @@ function berekenReizen(wie){
     if(!ok) return;
 
     /* rekenen */
-    var reisDag = 0, reisMin = 0, reisHotel = 0;
+    var reisDag = 0, reisMin = 0, reisHotel = 0, reisBoven = 0;
     lijst.forEach(function(x){
       var bedrag = cat === 1 ? x.land.kort : x.land.lang;
       x.bedrag = bedrag;
@@ -820,14 +850,30 @@ function berekenReizen(wie){
       x.netto = rond(x.bruto - x.min);
       reisDag += x.netto; reisMin += x.min; reisHotel += x.hotel;
       $('l' + x.l.id + 'info').textContent = x.land.naam + ': ' + eur0(bedrag) + ' per dag' + (cat === 2 ? ' (lange reis)' : '') + ', ' + mv(x.dagen, 'dag', 'dagen') + (r.landen.length > 1 ? ' en ' + mv(x.nachten, 'nacht', 'nachten') : '') + '.';
-      if(cat === 1 && bedrag < CONFIG.algemeenForfait && laag.indexOf(x.land.naam) < 0) laag.push(x.land.naam);
-      if(x.hotel && x.nachten > 0 && x.land.hotel && x.hotel / x.nachten > x.land.hotel) boven.push({ land: x.land.naam, perNacht: x.hotel / x.nachten, plafond: x.land.hotel });
+      if(bedrag < CONFIG.algemeenForfait && laag.indexOf(x.land.naam) < 0) laag.push(x.land.naam);
+      x.boven = 0;
+      if(x.hotel && x.nachten > 0 && x.land.hotel && x.hotel / x.nachten > x.land.hotel){
+        x.boven = rond(x.hotel - x.nachten * x.land.hotel);
+        boven.push({ land: x.land.naam, perNacht: x.hotel / x.nachten, plafond: x.land.hotel, nachten: x.nachten, boven: x.boven });
+      }
+      if(x.hotel && x.nachten > 0 && !x.land.hotel) geenPlafond = true;
+      reisBoven += x.boven;
     });
     if(cat === 2) lang = true;
     if(r.terug > VANDAAG) toekomst = true;
     $(p + 'duur').textContent = mv(dagen, 'kalenderdag', 'kalenderdagen') + (dagen > 1 ? ' en ' + mv(nachtenTot, 'nacht', 'nachten') : '') + (cat === 2 ? '. Meer dan ' + CONFIG.grensDagen + ' dagen: de lagere bedragen gelden voor de hele reis.' : '.');
-    res.push({ nr: nr, r: r, dagen: dagen, cat: cat, lijst: lijst, dag: rond(reisDag), min: rond(reisMin), hotel: rond(reisHotel) });
+    res.push({ nr: nr, r: r, dagen: dagen, cat: cat, lijst: lijst, dag: rond(reisDag), min: rond(reisMin), hotel: rond(reisHotel), boven: rond(reisBoven) });
   });
+
+  /* maaltijdcheques op reisdagen */
+  zetFout('mcDagen',''); zetFout('mcBedrag','');
+  var mcDagen = leesAantal($('mcDagen').value), mcBedrag = leesBedrag($('mcBedrag').value), alleDagen = 0;
+  res.forEach(function(x){ alleDagen += x.dagen; });
+  if(mcDagen !== null && isNaN(mcDagen)){ zetFout('mcDagen','Vul een positief heel getal in, bijvoorbeeld 0 of 3.'); fouten.push({ id:'mcDagen', t:'Maaltijdcheques: vul een positief heel getal in.' }); mcDagen = 0; }
+  mcDagen = mcDagen || 0;
+  if(mcDagen && res.length && mcDagen > alleDagen){ zetFout('mcDagen','Dat zijn er meer dan je dagen in het buitenland (' + alleDagen + ').'); fouten.push({ id:'mcDagen', t:'Maaltijdcheques: meer dagen dan je reisdagen.' }); mcDagen = 0; }
+  if(mcDagen && (mcBedrag === null || isNaN(mcBedrag) || mcBedrag < 0)){ zetFout('mcBedrag','Vul het bedrag in, bijvoorbeeld 6,91.'); fouten.push({ id:'mcBedrag', t:'Maaltijdcheques: vul het deel van de vennootschap in.' }); mcDagen = 0; }
+  var mcMin = mcDagen ? rond(mcDagen * mcBedrag) : 0;
 
   var h = '<h2>Jouw resultaat</h2>';
   if(fouten.length){
@@ -839,24 +885,31 @@ function berekenReizen(wie){
     $('out').innerHTML = h; meldHoogte(); return;
   }
 
-  var totDag = 0, totHotel = 0, totDagen = 0, totMin = 0;
-  res.forEach(function(x){ totDag += x.dag; totHotel += x.hotel; totDagen += x.dagen; totMin += x.min; });
-  totDag = rond(totDag); totHotel = rond(totHotel); totMin = rond(totMin);
+  var totDag = 0, totHotel = 0, totDagen = 0, totMin = 0, totBoven = 0;
+  res.forEach(function(x){ totDag += x.dag; totHotel += x.hotel; totDagen += x.dagen; totMin += x.min; totBoven += x.boven; });
+  totDag = rond(totDag); totHotel = rond(totHotel); totMin = rond(totMin); totBoven = rond(totBoven);
+  var totDagBruto = totDag;
+  mcMin = Math.min(mcMin, totDag);
+  totDag = rond(totDag - mcMin);
   var tot = rond(totDag + totHotel);
+  var wnBoven = wie === 'wn' && totBoven > 0;
 
   h += '<p class="label">Belastingvrij uit te betalen aan ' + wieTekst(wie) + '</p>';
   h += '<div class="big">' + eur(tot) + '</div>';
-  h += '<p class="lead">Voor ' + mv(res.length, 'reis', 'reizen') + ' en ' + mv(totDagen, 'dag', 'dagen') + ' in het buitenland' + (totHotel ? ', hotelkosten inbegrepen' : '') + '. Je vennootschap trekt dat volledig af, en ' + (wie === 'wn' ? 'je werknemer betaalt' : 'jij betaalt') + ' er geen belastingen op.</p>';
+  h += '<p class="lead">Voor ' + mv(res.length, 'reis', 'reizen') + ' en ' + mv(totDagen, 'dag', 'dagen') + ' in het buitenland' + (totHotel ? ', hotelkosten inbegrepen' : '') + '. Je vennootschap trekt dat volledig af, en ' + (wie === 'wn' ? 'je werknemer betaalt' : 'jij betaalt') + ' er geen belastingen op.' + (wnBoven ? ' Op ' + eur(totBoven) + ' van het hotel is wel RSZ verschuldigd, zie hieronder.' : '') + '</p>';
   h += '<p class="advies"><b>Druk je onkostennota af</b>, laat ze tekenen en steek ze bij je boekhouding' + (totHotel ? ', samen met je hotelfacturen' : '') + '. Betaal het bedrag dan over van de rekening van je vennootschap.</p>';
   h += '<div class="kpis">' +
     '<div class="kpi"><div class="k">Dagvergoeding</div><div class="v">' + eur(totDag) + '</div></div>' +
     '<div class="kpi"><div class="k">Hotel terug (met factuur)</div><div class="v">' + eur(totHotel) + '</div></div>' +
-    '<div class="kpi"><div class="k">Dagen in het buitenland</div><div class="v">' + totDagen + '</div></div>' +
+    (wnBoven ? '<div class="kpi"><div class="k">Waarvan hotel boven plafond (RSZ)</div><div class="v">' + eur(totBoven) + '</div></div>' : '<div class="kpi"><div class="k">Dagen in het buitenland</div><div class="v">' + totDagen + '</div></div>') +
     '</div>';
 
+  if(wnBoven) h += '<div class="note"><b>RSZ op het hotel.</b> ' + boven.map(function(b){ return 'In ' + esc(b.land) + ' kost het hotel ' + eur(b.perNacht) + ' per nacht, het plafond is ' + eur0(b.plafond) + '. Over ' + mv(b.nachten, 'nacht', 'nachten') + ' is dat ' + eur(b.boven) + ' te veel'; }).join('. ') + '. Voor de belastingen mag je de volledige factuur terugbetalen. Voor de RSZ is het deel boven het plafond loon: geef ' + eur(totBoven) + ' door aan je sociaal secretariaat, zodat ze het als loon aangeven en er RSZ op inhouden.</div>';
   if(totMin) h += '<div class="tip">Omdat er al maaltijden of kleine kosten betaald waren, gaat er ' + eur(totMin) + ' af. In <b>Meer uitleg</b> zie je per land hoeveel.</div>';
+  if(mcMin) h += '<div class="tip">Voor ' + mv(mcDagen, 'dag', 'dagen') + ' met een maaltijdcheque gaat er ' + eur(mcMin) + ' af: ' + mcDagen + ' × ' + eur(mcBedrag) + ', het deel van de vennootschap.</div>';
+  if(wie === 'wn' && geenPlafond) h += '<div class="note">Voor een land dat niet op de lijst staat, is er geen plafond voor het hotel. Vraag je sociaal secretariaat welk bedrag de RSZ daar aanvaardt.</div>';
   if(lang) h += '<div class="note">Minstens één reis duurt meer dan ' + CONFIG.grensDagen + ' dagen. Voor die reis gelden de lagere bedragen, voor elke dag. Hou ook bij dat het om werk gaat en niet om een verhuis naar het buitenland.</div>';
-  if(boven.length) h += '<div class="note">Je hotel in ' + boven.map(function(b){ return esc(b.land) + ' kost ' + eur(b.perNacht) + ' per nacht'; }).join(', ') + '. Dat is meer dan het plafond voor ambtenaren (' + boven.map(function(b){ return eur0(b.plafond); }).join(', ') + '). Je mag de echte kost terugbetalen, maar zorg dat je kan uitleggen waarom dit hotel nodig was, bijvoorbeeld omdat het naast de beurs ligt.</div>';
+  if(boven.length && wie !== 'wn') h += '<div class="note">Je hotel in ' + boven.map(function(b){ return esc(b.land) + ' kost ' + eur(b.perNacht) + ' per nacht'; }).join(', ') + '. Dat is meer dan het plafond voor ambtenaren (' + boven.map(function(b){ return eur0(b.plafond); }).join(', ') + '). Je mag de echte kost terugbetalen, maar zorg dat je kan uitleggen waarom dit hotel nodig was, bijvoorbeeld omdat het naast de beurs ligt.</div>';
   if(laag.length) h += '<div class="tip">Voor ' + laag.map(esc).join(', ') + ' ligt het dagbedrag onder ' + eur(CONFIG.algemeenForfait) + '. Je vennootschap mag ook voor buitenlandse reizen een vast bedrag van ' + eur(CONFIG.algemeenForfait) + ' per dag gebruiken, welk land het ook is. Vraag je boekhouder of dat voor jou beter uitkomt.</div>';
   if(toekomst) h += '<div class="note">Een of meer reizen liggen nog in de toekomst. De calculator rekent met de lijst die nu geldt. Verschijnt er voor je vertrek een nieuwe lijst, dan kunnen de bedragen nog veranderen.</div>';
 
@@ -868,24 +921,27 @@ function berekenReizen(wie){
     x.lijst.forEach(function(y){
       h += '<div class="r"><span>' + esc(y.land.naam) + ': ' + y.dagen + ' × ' + eur(y.bedrag) + '</span><b>' + eur(y.bruto) + '</b></div>';
       if(y.middag) h += '<div class="r"><span>Min ' + mv(y.middag, 'middagmaal', 'middagmalen') + ' al betaald (35% van ' + eur(y.bedrag) + ')</span><b>' + eur(y.minM) + '</b></div>';
-      if(y.avond) h += '<div class="r"><span>Min ' + mv(y.avond, 'avondmaal', 'avondmalen') + ' al betaald (45% van ' + eur(y.bedrag) + ')</span><b>' + eur(y.minA) + '</b></div>';
+      if(y.avond) h += '<div class="r"><span>Min ' + mv(y.avond, 'avondmaal', 'avondmalen') + ' al betaald' + (y.hpAvond ? ', waarvan ' + y.hpAvond + ' in halfpension' : '') + ' (45% van ' + eur(y.bedrag) + ')</span><b>' + eur(y.minA) + '</b></div>';
       if(y.klein) h += '<div class="r"><span>Min ' + mv(y.klein, 'dag', 'dagen') + ' met kleine kosten betaald (20% van ' + eur(y.bedrag) + ')</span><b>' + eur(y.minK) + '</b></div>';
       if(y.hotel) h += '<div class="r"><span>Plus hotel in ' + esc(y.land.naam) + ' (factuur)</span><b>' + eur(y.hotel) + '</b></div>';
+      if(y.boven && wie === 'wn') h += '<div class="r"><span>Waarvan boven het plafond: ' + y.nachten + ' × ' + eur0(y.land.hotel) + ' toegelaten, rest is loon voor de RSZ</span><b>' + eur(y.boven) + '</b></div>';
     });
     h += '<div class="r tot"><span>Totaal reis ' + x.nr + '</span><b>' + eur(rond(x.dag + x.hotel)) + '</b></div>';
   });
+  if(mcMin) h += '<div class="r"><span>Min ' + mv(mcDagen, 'dag', 'dagen') + ' met maaltijdcheque (' + eur(mcBedrag) + ' per dag)</span><b>' + eur(mcMin) + '</b></div>';
   h += '<div class="r tot"><span>Totaal alle reizen</span><b>' + eur(tot) + '</b></div></div>';
   if(res.some(function(x){ return x.lijst.length > 1; })) h += '<div class="tip">Bij een reis door meer landen telt de dag van vertrek voor je eerste land. Elke volgende dag telt voor het land waar je de nacht voordien sliep. Zo komt je eerste land altijd aan één dag meer dan het aantal nachten.</div>';
   h += '<div class="tip">Sinds 1 januari 2025 krijg je ook voor de dag van vertrek en de dag van terugkeer het volledige bedrag. Een dagje heen en terug telt dus als een volle dag.</div>';
   h += '</details>';
 
-  h += notaHTML(wie, res, totDag, totHotel, tot);
+  h += notaHTML(wie, res, totDag, totHotel, tot, { mcMin: mcMin, mcDagen: mcDagen, mcBedrag: mcBedrag, boven: wnBoven ? totBoven : 0 });
   h += '<div class="result-knoppen"><button type="button" class="btn licht" onclick="drukAf()">Druk je onkostennota af of bewaar als pdf</button></div>';
   h += vraagBlok();
   zetUit(h);
 }
 
-function notaHTML(wie, res, totDag, totHotel, tot){
+function notaHTML(wie, res, totDag, totHotel, tot, x2){
+  x2 = x2 || {};
   var naam = $('naam').value.trim();
   var h = '<div class="print-only nota"><h2>Onkostennota buitenlandse dienstreizen</h2>';
   h += '<div>' + (wie === 'wn' ? 'Werknemer' : 'Bedrijfsleider') + ': <b>' + (naam ? esc(naam) : '..............................................') + '</b></div>';
@@ -896,10 +952,11 @@ function notaHTML(wie, res, totDag, totHotel, tot){
         '<td class="n">' + y.dagen + ' × ' + eur(y.bedrag) + '</td><td class="n">' + (y.min ? eur(y.min) : '') + '</td><td class="n">' + (y.hotel ? eur(y.hotel) : '') + '</td><td class="n">' + eur(rond(y.netto + y.hotel)) + '</td></tr>';
     });
   });
+  if(x2.mcMin) h += '<tr><td colspan="6">Min ' + mv(x2.mcDagen, 'dag', 'dagen') + ' met maaltijdcheque (' + x2.mcDagen + ' × ' + eur(x2.mcBedrag) + ')</td><td class="n">- ' + eur(x2.mcMin) + '</td></tr>';
   h += '<tr class="tot"><td colspan="6">Dagvergoeding</td><td class="n">' + eur(totDag) + '</td></tr>';
   if(totHotel) h += '<tr class="tot"><td colspan="6">Hotelkosten volgens bijgevoegde facturen</td><td class="n">' + eur(totHotel) + '</td></tr>';
   h += '<tr class="tot"><td colspan="6">Totaal te betalen</td><td class="n">' + eur(tot) + '</td></tr></tbody></table>';
-  h += '<div style="font-size:9.5pt">Forfaitaire verblijfsvergoeding voor kosten eigen aan de werkgever, volgens de landenlijst van de FOD Buitenlandse Zaken (' + CONFIG.lijstNaam + ') die de fiscus aanvaardt. Verminderd met 35% per betaald middagmaal, 45% per betaald avondmaal en 20% per dag met betaalde kleine kosten. Opgemaakt op ' + datumNL(VANDAAG) + '.</div>';
+  h += '<div style="font-size:9.5pt">Forfaitaire verblijfsvergoeding voor kosten eigen aan de werkgever, volgens de landenlijst van de FOD Buitenlandse Zaken (' + CONFIG.lijstNaam + ') die de fiscus aanvaardt. Verminderd met 35% per betaald middagmaal, 45% per betaald avondmaal en 20% per dag met betaalde kleine kosten.' + (x2.mcMin ? ' Verminderd met het werkgeversdeel van de maaltijdcheques op reisdagen.' : '') + (x2.boven ? ' Van de hotelkosten ligt ' + eur(x2.boven) + ' boven het plafond per land en wordt voor de RSZ als loon aangegeven.' : '') + ' Opgemaakt op ' + datumNL(VANDAAG) + '.</div>';
   h += '<div class="handtekening"><div>Datum en handtekening aanvrager</div><div>Datum en handtekening voor goedkeuring</div></div></div>';
   return h;
 }
@@ -913,7 +970,7 @@ function zetUit(h){
 }
 
 function vulVoorbeeld(){
-  $('wie').value = 'bl';
+  $('wie').value = 'bl'; $('mcDagen').value = '0';
   reizen = CONFIG.voorbeeld.map(function(v){
     var vertrek = isoMinDagen(v.dagenTerug);
     return nieuweReis({ vertrek: vertrek, terug: isoPlusDagen(vertrek, v.duur - 1), waar: v.waar, landen: v.landen.map(function(l){ return Object.assign({}, l); }) });
@@ -924,14 +981,14 @@ function vulVoorbeeld(){
 }
 function wisAlles(){
   reizen = [nieuweReis()]; tekenReizen();
-  $('naam').value = '';
+  $('naam').value = ''; $('mcDagen').value = '0'; $('mcBedrag').value = '6,91';
   bereken();
   if($('wie').value !== 'ez') $('r' + reizen[0].id + 'v').focus();
 }
 function drukAf(){ window.print(); }
 function naarTrajecten(){ $('trajecten').scrollIntoView({behavior:'smooth', block:'start'}); }
 
-['wie','naam'].forEach(function(id){ $(id).addEventListener('input', bereken); $(id).addEventListener('change', bereken); });
+['wie','naam','mcDagen','mcBedrag'].forEach(function(id){ $(id).addEventListener('input', bereken); $(id).addEventListener('change', bereken); });
 $('btnVoorbeeld').addEventListener('click', vulVoorbeeld);
 $('btnWis').addEventListener('click', wisAlles);
 Array.prototype.forEach.call(document.querySelectorAll('details'), function(d){ d.addEventListener('toggle', meldHoogte); });
