@@ -21,9 +21,9 @@
 @font-face{font-family:'Outfit';src:url('../fonts/outfit-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:'Outfit';src:url('../fonts/outfit-800.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
 :root{
-  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#9a2344;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#c81f73;
-  --sky-zacht:#eef1fa;--midnight-donker:#4a5a8f;
-  --ink:#2b1d22;--muted:#6f565d;--line:#f1dccd;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
+  --creme:#fef0e6;--perzik:#fac196;--lila-licht:#b8c5e6;--bordeaux:#bb2d53;--bordeaux-donker:#e72687;--oranje:#f3925a;--lila:#94a3d3;--roze:#e72687;--roze-donker:#bb2d53;
+  --sky-zacht:#fef0e6;--midnight-donker:#bb2d53;
+  --ink:#2b1d22;--muted:#6f565d;--line:#fac196;--card:#fff;--shadow:0 10px 30px rgba(187,45,83,.08)
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--creme);color:var(--ink);font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.55;font-weight:400}
@@ -32,9 +32,9 @@ b,strong{font-weight:700}
 a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--lila);outline-offset:2px}
 .terug{display:inline-block;color:var(--bordeaux);font-weight:600;font-size:14.5px;text-decoration:none;margin:0 0 12px;padding:4px 0}
 .terug:hover{text-decoration:underline}
-.hero{background:linear-gradient(180deg,var(--lila-licht) 0%,#dcc3c8 55%,var(--perzik) 100%);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
+.hero{background:var(--perzik);border-radius:24px;padding:32px 26px 30px;margin-bottom:20px}
 .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--bordeaux);font-weight:700;margin:0 0 10px}
-h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--bordeaux);margin:0 0 12px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.05;color:var(--ink);margin:0 0 12px}
 .hero-note{margin:14px 0 0;font-size:13.5px;font-weight:600;color:var(--bordeaux)}
 .intro{margin:0;font-size:16.5px}
 .card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:24px 22px;margin-bottom:18px}
@@ -47,10 +47,10 @@ label.lbl,.lbl{display:block;font-weight:600;font-size:15px;margin:0 0 7px}
 .hint{font-size:13.5px;color:var(--muted);margin-top:6px}
 .fout{font-size:13.5px;color:var(--bordeaux);font-weight:700;margin-top:6px}
 .fout:empty{display:none}
-select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fffaf6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
+select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:#fef0e6;border:1.5px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s,box-shadow .15s;min-height:48px}
 .card.blauw select,.card.blauw input[type=text]{background:#fff;border-color:var(--lila-licht)}
 select:focus,input[type=text]:focus{border-color:var(--lila);box-shadow:0 0 0 3px rgba(148,163,211,.25)}
-input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
+input[aria-invalid=true]{border-color:var(--bordeaux);background:#fef0e6}
 .money{position:relative}
 .money span{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
 .money input{padding-left:30px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
@@ -59,8 +59,8 @@ input[aria-invalid=true]{border-color:var(--bordeaux);background:#fff1f4}
 .unit input{padding-right:44px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .keuze{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
-.keuze label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;background:#fffaf6;font-size:15px}
-.keuze label:has(input:checked){border-color:var(--roze);background:#fdeef6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
+.keuze label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;background:#fef0e6;font-size:15px}
+.keuze label:has(input:checked){border-color:var(--roze);background:#fef0e6;box-shadow:0 0 0 2px rgba(231,38,135,.15)}
 .keuze input{margin-top:4px;accent-color:var(--roze)}
 .keuze b{display:block}
 .keuze span.k{font-size:13.5px;color:var(--muted)}
@@ -69,7 +69,7 @@ legend{padding:0}
 .btn{display:inline-flex;align-items:center;gap:6px;background:var(--bordeaux);color:var(--creme);border:0;border-radius:999px;font:inherit;font-weight:700;font-size:15px;padding:11px 18px;cursor:pointer;transition:background .15s;min-height:44px}
 .btn:hover{background:var(--bordeaux-donker)}
 .btn.ghost{background:transparent;color:var(--bordeaux);border:1.5px solid var(--bordeaux)}
-.btn.ghost:hover{background:#fff1f4}
+.btn.ghost:hover{background:#fef0e6}
 .btn.licht{background:var(--creme);color:var(--bordeaux)}
 .btn.licht:hover{background:#fff}
 .btn.blauw{background:var(--lila-licht);color:var(--ink)}
@@ -186,7 +186,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <li><b>Zoek het kadastraal inkomen op.</b> Het staat op het aanslagbiljet van de onroerende voorheffing van de woning. Neem het <b>niet geïndexeerde</b> bedrag: dat is het kleinste getal.</li>
       <li><b>Kies wat je vennootschap betaalt.</b> Betaalt ze ook je verwarming of je elektriciteit, dan komt daar een vast bedrag per jaar bij.</li>
       <li><b>Betaal je zelf iets terug</b> aan je vennootschap? Vul dat in. Het voordeel wordt dan kleiner.</li>
-      <li><b>Kies je belastingschijf.</b> Dan zie je wat het je netto kost. Vul je loon in, dan kijkt de calculator ook of je onder de nieuwe grens van 20% blijft.</li>
+      <li><b>Kies je belastingschijf.</b> Dan zie je wat het je netto kost. Vul je loon in, dan kijkt de calculator ook of je onder de nieuwe grens van 20% blijft. Als bedrijfsleider zie je dan ook of je de minimumbezoldiging van € 51.000 haalt.</li>
     </ol>
     <p class="klein">Eerst eens kijken hoe het werkt? Klik op <b>Probeer met een voorbeeld</b>.</p>
   </details>
@@ -203,7 +203,8 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
     <fieldset>
       <legend class="lbl">Wie woont er gratis?</legend>
       <div class="keuze">
-        <label><input type="radio" name="wie" value="leider" checked><span><b>Ik, als bedrijfsleider</b><span class="k">Ook voor leidinggevend personeel.</span></span></label>
+        <label><input type="radio" name="wie" value="leider" checked><span><b>Ik, als bedrijfsleider</b><span class="k">Zaakvoerder of bestuurder, met sociale bijdragen als zelfstandige.</span></span></label>
+        <label><input type="radio" name="wie" value="kader"><span><b>Een werknemer met een leidinggevende functie</b><span class="k">Werkt met een arbeidscontract. Voor verwarming en elektriciteit gelden de hogere bedragen van bedrijfsleiders.</span></span></label>
         <label><input type="radio" name="wie" value="ander"><span><b>Een gewone werknemer</b><span class="k">Bijvoorbeeld je partner, als die bij je vennootschap werkt.</span></span></label>
       </div>
     </fieldset>
@@ -229,6 +230,12 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
         <select id="jaar"></select>
       </div>
     </div>
+    <div class="field">
+      <label class="lbl" for="maanden">Aantal maanden dat je er dat jaar woont</label>
+      <div class="unit"><span aria-hidden="true">maanden</span><input type="text" id="maanden" inputmode="numeric" value="12" autocomplete="off" aria-describedby="maanden-hint maanden-fout" style="padding-right:84px"></div>
+      <div class="hint" id="maanden-hint">Verhuis je in de loop van het jaar, dan telt het voordeel enkel voor de maanden dat je er woont.</div>
+      <div class="fout" id="maanden-fout"></div>
+    </div>
     <fieldset id="energieWrap">
       <legend class="lbl">Wat betaalt je vennootschap nog?</legend>
       <div class="keuze">
@@ -245,7 +252,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
     <div class="field">
       <label class="lbl" for="huurAlt">Wat zou je betalen om zo'n woning zelf te huren, per maand (niet verplicht)</label>
       <div class="money"><span aria-hidden="true">€</span><input type="text" id="huurAlt" inputmode="decimal" placeholder="bv. 1.200" autocomplete="off" aria-describedby="huurAlt-hint huurAlt-fout"></div>
-      <div class="hint" id="huurAlt-hint">Kijk naar huurprijzen van gelijkaardige woningen in je buurt. Dan vergelijkt de calculator voor jou.</div>
+      <div class="hint" id="huurAlt-hint">Kijk naar huurprijzen van gelijkaardige woningen in je buurt, zonder energie. Dan vergelijkt de calculator voor jou.</div>
       <div class="fout" id="huurAlt-fout"></div>
     </div>
   </section>
@@ -255,8 +262,9 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
     <p class="sub">Het voordeel wordt belast zoals loon, aan je hoogste schijf.</p>
     <div class="two">
       <div class="field"><label class="lbl" for="tar">Hoogste belastingschijf</label>
-        <select id="tar"><option value="0.5">50%</option><option value="0.45">45%</option><option value="0.4">40%</option><option value="0.25">25%</option></select></div>
-      <div class="field"><label class="lbl" for="gem">Gemeentebelasting</label><div class="unit"><span aria-hidden="true">%</span><input type="text" id="gem" inputmode="decimal" value="7" autocomplete="off" aria-describedby="gem-fout"></div><div class="fout" id="gem-fout"></div></div>
+        <select id="tar" aria-describedby="tar-hint"><option value="0.5">50%</option><option value="0.45" selected>45%</option><option value="0.4">40%</option><option value="0.25">25%</option></select>
+        <div class="hint" id="tar-hint">Met een loon van € 51.000 zit je in de schijf van 45%. De schijf van 50% begint pas rond € 63.000 bruto.</div></div>
+      <div class="field"><label class="lbl" for="gem">Gemeentebelasting</label><div class="unit"><span aria-hidden="true">%</span><input type="text" id="gem" inputmode="decimal" value="7,2" autocomplete="off" aria-describedby="gem-fout"></div><div class="fout" id="gem-fout"></div></div>
     </div>
     <div class="field" id="socWrap">
       <label class="lbl" for="soc">Sociale bijdragen als zelfstandige</label>
@@ -269,7 +277,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
     <h2 id="h-20">De regel van 20% (niet verplicht)</h2>
     <p class="sub" id="regel20sub">Vanaf inkomstenjaar 2026 mogen je forfaitaire voordelen alle aard samen niet meer zijn dan 20% van je totale bezoldiging. Anders verliest je vennootschap het verlaagd tarief.</p>
     <div class="two">
-      <div class="field"><label class="lbl" for="loon">Je brutoloon per jaar, zonder voordelen</label><div class="money"><span aria-hidden="true">€</span><input type="text" id="loon" inputmode="decimal" placeholder="bv. 51.000" autocomplete="off" aria-describedby="loon-fout"></div><div class="fout" id="loon-fout"></div></div>
+      <div class="field"><label class="lbl" for="loon" id="loonLbl">Je brutoloon per jaar, zonder voordelen</label><div class="money"><span aria-hidden="true">€</span><input type="text" id="loon" inputmode="decimal" placeholder="bv. 51.000" autocomplete="off" aria-describedby="loon-hint loon-fout"></div><div class="hint" id="loon-hint"></div><div class="fout" id="loon-fout"></div></div>
       <div class="field"><label class="lbl" for="andere">Je andere voordelen alle aard per jaar</label><div class="money"><span aria-hidden="true">€</span><input type="text" id="andere" inputmode="decimal" placeholder="0" autocomplete="off" aria-describedby="andere-hint andere-fout"></div><div class="hint" id="andere-hint">Bijvoorbeeld je bedrijfswagen, laptop of gsm.</div><div class="fout" id="andere-fout"></div></div>
     </div>
   </section>
@@ -298,7 +306,8 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
   <details class="uitleg">
     <summary>Wat als je werknemer bent?</summary>
     <ul>
-      <li>Voor de belastingen gelden dezelfde formule voor de woning en lagere vaste bedragen voor verwarming en elektriciteit.</li>
+      <li>Voor de belastingen gelden dezelfde formule voor de woning en lagere vaste bedragen voor verwarming en elektriciteit. Heeft de werknemer een leidinggevende functie, dan gelden dezelfde bedragen als voor bedrijfsleiders.</li>
+      <li>Ook voor werknemers geldt vanaf 2026 de grens van 20%. Die telt de voordelen van alle werknemers samen, tegenover hun belastbaar loon op de fiches 281.10. Gaan ze erover, dan betaalt de werkgever een aparte heffing van 7,5% op het deel boven de grens. Het verlaagd tarief van de vennootschap blijft dan wel behouden.</li>
       <li>Voor de RSZ telt meestal de <b>echte waarde</b> van de woning, niet dit vaste bedrag. Dat zit niet in deze berekening.</li>
       <li>Voor een werknemer rekent de calculator enkel de personenbelasting op het voordeel, zonder forfaitaire beroepskosten.</li>
     </ul>
@@ -335,9 +344,15 @@ var CONFIG = {
   /* per inkomstenjaar (aanslagjaar = jaar + 1, wordt automatisch berekend)
      kiIndex = indexeringscoëfficiënt KI; leider = bedrijfsleiders en leidinggevend personeel; ander = andere begunstigden */
   jaren: [
-    { jaar: 2026, kiIndex: 2.3000, leider: { verw: 2560, elek: 1280 }, ander: { verw: 1150, elek: 580 }, regel20: true, voorlopig: false },
-    { jaar: 2025, kiIndex: 2.2446, leider: { verw: 2500, elek: 1250 }, ander: { verw: 1130, elek: 560 }, regel20: false, voorlopig: false }
+    { jaar: 2026, kiIndex: 2.3000, leider: { verw: 2560, elek: 1280 }, ander: { verw: 1150, elek: 580 }, regel20: true, minBez: 51000, bkMax: 3200, voorlopig: false },
+    { jaar: 2025, kiIndex: 2.2446, leider: { verw: 2500, elek: 1250 }, ander: { verw: 1130, elek: 560 }, regel20: false, minBez: 45000, bkMax: 3130, voorlopig: false }
   ],
+  /* minBez = minimumbezoldiging bedrijfsleider voor het verlaagd VenB-tarief; bkMax = maximum forfaitaire beroepskosten bedrijfsleider (3%)
+     bron: practicali.be geïndexeerde bedragen AJ 2027 (AJ 2027: 51.000 en 3.200; AJ 2026: 45.000 en 3.130)
+     20%-regel per categorie: alle bedrijfsleiders samen (fiches 281.20), alle werknemers samen (fiches 281.10).
+     Werknemers boven 20%: afzonderlijke heffing van 7,5% ten laste van de werkgever (Securex, 13/07/2026). */
+  heffingWerknemer: 0.075,
+  rszWerknemer: 0.1307,
   breukGebouw: 100/60,
   breukGrond: 100/90,
   coefGebouw: 2,
@@ -356,13 +371,13 @@ var CONFIG = {
   trajectenIntro: 'Een woning, een wagen, loon of dividend: alles wat je uit je vennootschap haalt, heeft een prijs. In mijn trajecten leer je zelf uitrekenen wat elke keuze jou netto kost. Mijn trajecten zijn er exclusief voor vrouwelijke ondernemers.',
   vraagTekst: 'Wil je dit voortaan zelf kunnen inschatten?',
   knopTekst: 'Ontdek mijn trajecten',
-  voorbeeld: { wie: 'leider', goed: 'woning', ki: '1.500', deel: '100', verw: true, elek: true, bijdrage: '', huurAlt: '1.400', tar: '0.5', gem: '7', soc: '0.205', loon: '51.000', andere: '2.060' }
+  voorbeeld: { wie: 'leider', goed: 'woning', ki: '1.500', deel: '100', maanden: '12', verw: true, elek: true, bijdrage: '', huurAlt: '1.400', tar: '0.45', gem: '7,2', soc: '0.205', loon: '51.000', andere: '2.060' }
 };
 /* ================================================================================ */
 
 var $ = function(id){ return document.getElementById(id); };
-var VELDEN = ['ki','deel','bijdrage','huurAlt','gem','loon','andere'];
-var NAMEN = { ki:'Kadastraal inkomen', deel:'Deel dat je privé gebruikt', bijdrage:'Wat je zelf terugbetaalt', huurAlt:'Huur van een gelijkaardige woning', gem:'Gemeentebelasting', loon:'Brutoloon', andere:'Andere voordelen alle aard' };
+var VELDEN = ['ki','deel','maanden','bijdrage','huurAlt','gem','loon','andere'];
+var NAMEN = { ki:'Kadastraal inkomen', deel:'Deel dat je privé gebruikt', maanden:'Aantal maanden', bijdrage:'Wat je zelf terugbetaalt', huurAlt:'Huur van een gelijkaardige woning', gem:'Gemeentebelasting', loon:'Brutoloon', andere:'Andere voordelen alle aard' };
 
 /* leest een bedrag zoals mensen het typen: 1.500 / 1500 / 1.500,50 / 12,5
    geeft null bij een leeg veld en NaN bij onzin of een negatief getal */
@@ -398,15 +413,16 @@ var LIJST = CONFIG.jaren.slice().sort(function(a,b){ return b.jaar - a.jaar; });
 function jaarInfo(){ var jaar = parseInt($('jaar').value, 10); return CONFIG.jaren.filter(function(x){ return x.jaar === jaar; })[0]; }
 function wie(){ var r = document.querySelector('input[name=wie]:checked'); return r ? r.value : 'leider'; }
 
-function zetRegels(j, cat){
+function zetRegels(j, cat, leider){
   var e = j[cat];
   $('regels').innerHTML =
     '<li><b>Woning</b> = niet geïndexeerd KI × ' + getal(j.kiIndex) + ' × 100/60 × 2. Die ' + getal(j.kiIndex) + ' is de indexeringscoëfficiënt voor ' + j.jaar + '. De formule is dezelfde of de woning nu van je vennootschap is of van iemand anders, en voor elk kadastraal inkomen.</li>' +
     '<li><b>Gemeubeld</b>: het voordeel × 5/3, dus twee derde erbij.</li>' +
     '<li><b>Enkel grond</b>: niet geïndexeerd KI × ' + getal(j.kiIndex) + ' × 100/90.</li>' +
-    '<li><b>Verwarming en elektriciteit</b>: een vast bedrag per jaar, ' + (cat === 'leider' ? 'voor bedrijfsleiders' : 'voor werknemers') + ' ' + eur0(e.verw) + ' en ' + eur0(e.elek) + '. Enkel als je vennootschap je ook de woning geeft.</li>' +
+    '<li><b>Verwarming en elektriciteit</b>: een vast bedrag per jaar, ' + (cat === 'leider' ? 'voor bedrijfsleiders en leidinggevend personeel' : 'voor gewone werknemers') + ' ' + eur0(e.verw) + ' en ' + eur0(e.elek) + '. Enkel als je vennootschap je ook de woning geeft.</li>' +
+    '<li>Woon je er niet het hele jaar, dan telt het voordeel per maand: het jaarbedrag × aantal maanden / 12.</li>' +
     '<li>Betaal je zelf iets terug, dan gaat dat van het voordeel af.</li>' +
-    (cat === 'leider' ? '<li>Als bedrijfsleider betaal je op het voordeel <b>sociale bijdragen</b> en <b>personenbelasting</b>, zoals op loon. De calculator trekt eerst ' + pct(CONFIG.beroepskosten) + ' forfaitaire beroepskosten af. Je sociale bijdragen zijn zelf aftrekbaar, dus de belasting komt op wat overblijft. De beheerskosten van je sociaal verzekeringsfonds zitten er niet in.</li>' : '<li>Voor een werknemer rekent de calculator enkel personenbelasting op het voordeel.</li>');
+    (leider ? '<li>Als bedrijfsleider betaal je op het voordeel <b>sociale bijdragen</b> en <b>personenbelasting</b>, zoals op loon. De calculator trekt eerst ' + pct(CONFIG.beroepskosten) + ' forfaitaire beroepskosten af, met een maximum van ' + eur0(j.bkMax) + ' op je hele bezoldiging. Vul je je loon in, dan houdt de calculator rekening met dat maximum. Je sociale bijdragen zijn zelf aftrekbaar, dus de belasting komt op wat overblijft. De beheerskosten van je sociaal verzekeringsfonds zitten er niet in.</li>' : '<li>Voor een werknemer rekent de calculator enkel personenbelasting op het voordeel.</li>');
   var t = '<thead><tr><th>Inkomstenjaar</th><th class="n">Index KI</th><th class="n">Verwarming</th><th class="n">Elektriciteit</th></tr></thead><tbody>';
   LIJST.forEach(function(x){
     t += '<tr' + (x.jaar === j.jaar ? ' class="nu"' : '') + '><td>' + x.jaar + '</td><td class="n">' + getal(x.kiIndex) + '</td><td class="n">' + eur0(x[cat].verw) + '</td><td class="n">' + eur0(x[cat].elek) + '</td></tr>';
@@ -421,20 +437,26 @@ function zetFout(id, tekst){
 }
 
 function bereken(){
-  var j = jaarInfo(), cat = wie(), e = j[cat], aj = j.jaar + 1;
-  var goed = $('goed').value, grond = goed === 'grond', leider = cat === 'leider';
-  zetRegels(j, cat);
+  var j = jaarInfo(), keuze = wie(), cat = keuze === 'ander' ? 'ander' : 'leider', e = j[cat], aj = j.jaar + 1;
+  var goed = $('goed').value, grond = goed === 'grond', leider = keuze === 'leider';
+  zetRegels(j, cat, leider);
 
   /* velden tonen of verbergen */
   $('energieWrap').hidden = grond;
   $('socWrap').hidden = !leider;
-  $('regel20').hidden = !leider;
+  $('loonLbl').textContent = leider ? 'Brutoloon per jaar, zonder voordelen' : 'Belastbaar loon per jaar, zonder voordelen';
+  $('loon-hint').textContent = leider
+    ? 'Heeft je vennootschap meer bedrijfsleiders, dan telt de regel van 20% hen samen: vul dan het loon en de voordelen van iedereen samen in. De minimumbezoldiging van ' + eur0(j.minBez) + ' geldt wel per persoon, kijk die dan apart na.'
+    : 'Brutoloon min 13,07% RSZ, zoals op de fiche 281.10. De regel telt alle werknemers samen: heeft je vennootschap er meer, vul dan het loon en de voordelen van iedereen samen in.';
   $('verwBedrag').textContent = eur0(e.verw) + ' per jaar';
   $('elekBedrag').textContent = eur0(e.elek) + ' per jaar';
   $('soc-hint').textContent = 'In ' + j.jaar + ': 20,5% tot ' + eur(CONFIG.socGrens1) + ' netto belastbaar inkomen, 14,16% tot ' + eur(CONFIG.socPlafond) + ', daarboven niets meer. Twijfel je? Laat 20,5% staan.';
-  $('regel20sub').textContent = j.regel20
-    ? 'Vanaf inkomstenjaar 2026 mogen je forfaitaire voordelen alle aard samen niet meer zijn dan 20% van je totale bezoldiging, de voordelen zelf meegeteld. Anders verliest je vennootschap het verlaagd tarief van 20%.'
-    : 'Deze regel geldt pas vanaf inkomstenjaar 2026. Voor ' + j.jaar + ' speelt hij nog niet.';
+  $('regel20sub').textContent = (j.regel20
+    ? (leider
+      ? 'Vanaf inkomstenjaar 2026 mogen de forfaitaire voordelen alle aard van je bedrijfsleiders samen niet meer zijn dan 20% van hun totale bezoldiging, de voordelen zelf meegeteld. Anders verliest je vennootschap het verlaagd tarief van 20%.'
+      : 'Vanaf inkomstenjaar 2026 mogen de forfaitaire voordelen alle aard van je werknemers samen niet meer zijn dan 20% van hun totale belastbare bezoldiging. Gaan ze erover, dan betaalt je vennootschap een aparte heffing van 7,5% op het deel boven de grens.')
+    : 'De regel van 20% geldt pas vanaf inkomstenjaar 2026. Voor ' + j.jaar + ' speelt hij nog niet.') +
+    (leider ? ' Met je loon kijkt de calculator ook of je de minimumbezoldiging van ' + eur0(j.minBez) + ' haalt.' : '');
 
   var nietHuidig = j.jaar < HUIDIG && j === LIJST[0];
   $('heroNote').textContent = 'Cijfers voor inkomstenjaar ' + j.jaar + ' (aanslagjaar ' + aj + ').' + (nietHuidig ? ' De cijfers voor ' + HUIDIG + ' zijn nog niet bekend.' : '') + ' Deze calculator vervangt geen persoonlijk advies.';
@@ -445,10 +467,10 @@ function bereken(){
   VELDEN.forEach(function(id){ w[id] = leesGetal($(id).value); zetFout(id, ''); });
   function fout(id, tekst){ zetFout(id, tekst); fouten.push('<a href="#' + id + '" onclick="document.getElementById(\'' + id + '\').focus();return false" style="color:inherit"><b>' + NAMEN[id] + ':</b></a> ' + esc(tekst)); }
   VELDEN.forEach(function(id){
-    if(!leider && (id === 'loon' || id === 'andere')) return;
     if(w[id] !== null && isNaN(w[id])) fout(id, 'Vul hier een positief getal in, bijvoorbeeld 1.500 of 12,5.');
   });
   if(w.ki === 0) fout('ki', 'Het kadastraal inkomen moet groter zijn dan € 0.');
+  if(w.maanden !== null && !isNaN(w.maanden) && (w.maanden < 1 || w.maanden > 12 || w.maanden % 1 !== 0)) fout('maanden', 'Vul een heel aantal maanden in, van 1 tot 12.');
   if(w.deel !== null && !isNaN(w.deel) && (w.deel <= 0 || w.deel > 100)) fout('deel', 'Vul een percentage tussen 1 en 100 in.');
   if(w.gem !== null && w.gem > 12) fout('gem', 'Dat lijkt te hoog. De gemeentebelasting ligt meestal tussen 0% en 9%.');
 
@@ -470,16 +492,29 @@ function bereken(){
   } else {
     woning = kiGeind * CONFIG.breukGebouw * CONFIG.coefGebouw * (goed === 'gemeubeld' ? CONFIG.meubel : 1);
   }
-  var verw = (!grond && $('verw').checked) ? e.verw : 0;
-  var elek = (!grond && $('elek').checked) ? e.elek : 0;
+  /* woon je er niet het hele jaar, dan telt het voordeel per maand */
+  var mnd = (w.maanden === null ? 12 : w.maanden), fr = mnd / 12;
+  var woningJaar = woning;
+  woning = woningJaar * fr;
+  var verw = (!grond && $('verw').checked) ? e.verw * fr : 0;
+  var elek = (!grond && $('elek').checked) ? e.elek * fr : 0;
   var bruto = woning + verw + elek;
-  var bijdrJaar = (w.bijdrage || 0) * 12;
+  var bijdrJaar = (w.bijdrage || 0) * mnd;
   var vaa = Math.max(0, bruto - bijdrJaar);
+  var periode = mnd === 12 ? 'per jaar' : 'voor ' + mnd + ' maanden';
 
   /* wat het je kost */
   var gem = (w.gem || 0) / 100, schijf = parseFloat($('tar').value), T = schijf * (1 + gem);
   var r = leider ? parseFloat($('soc').value) : 0;
-  var na = leider ? vaa * (1 - CONFIG.beroepskosten) : vaa;
+  var bk = 0, bkBeperkt = false;
+  if(leider){
+    if(w.loon > 0){
+      var basis = w.loon + (w.andere || 0);
+      bk = Math.min(CONFIG.beroepskosten * (basis + vaa), j.bkMax) - Math.min(CONFIG.beroepskosten * basis, j.bkMax);
+    } else bk = vaa * CONFIG.beroepskosten;
+    bkBeperkt = bk < vaa * CONFIG.beroepskosten - 0.005;
+  }
+  var na = vaa - bk;
   var soc = na * r / (1 + r);
   var bel = Math.max(0, na - soc) * T;
   var kost = soc + bel;
@@ -487,32 +522,45 @@ function bereken(){
   /* hoofdgetal */
   var h = '<h2>Jouw resultaat</h2>';
   h += '<p class="label">Je voordeel alle aard in ' + j.jaar + '</p>';
-  h += '<div class="big">' + eur0(vaa) + ' <span style="font-size:.5em">per jaar</span></div>';
+  h += '<div class="big">' + eur0(vaa) + ' <span style="font-size:.5em">' + periode + '</span></div>';
   h += '<p class="lead">Op dat bedrag betaal je ' + (leider ? 'belasting en sociale bijdragen' : 'belasting') + ', alsof je het als loon kreeg.</p>';
 
-  /* advies */
-  var advies, huurAlt = w.huurAlt;
+  /* advies: de vergelijking met huren laat energie aan beide kanten weg */
+  var advies, huurAlt = w.huurAlt, wat = leider ? 'belasting en bijdragen' : 'belasting';
   if(vaa === 0) advies = 'Je betaalt zelf genoeg terug om het voordeel weg te werken. <b>Je betaalt er geen belasting op.</b>';
   else if(huurAlt > 0){
-    var huurJaar = huurAlt * 12;
-    if(kost < huurJaar) advies = 'Gratis wonen kost je ongeveer <b>' + eur0(kost / 12) + ' per maand</b> aan ' + (leider ? 'belasting en bijdragen' : 'belasting') + '. Zelf huren kost ' + eur0(huurAlt) + ' per maand. <b>Voor jou scheelt dat ' + eur0(huurJaar - kost) + ' per jaar</b>, maar laat ook de kosten in je vennootschap nakijken.';
-    else advies = 'Gratis wonen kost je ongeveer <b>' + eur0(kost / 12) + ' per maand</b>, meer dan de ' + eur0(huurAlt) + ' huur die je anders betaalt. <b>Zelf huren is hier goedkoper.</b>';
+    var woningNet = Math.max(0, woning - bijdrJaar);
+    var kostWoning = kost * Math.min(woningNet, vaa) / vaa;
+    var huurPeriode = huurAlt * mnd, energie = verw + elek > 0;
+    var zonder = energie ? 'Zonder verwarming en elektriciteit kost gratis wonen je ' : 'Gratis wonen kost je ';
+    var energieZin = energie ? ' De vergelijking laat verwarming en elektriciteit aan beide kanten weg, want die betaal je ook als je zelf huurt.' : '';
+    if(kostWoning < huurPeriode) advies = zonder + 'ongeveer <b>' + eur0(kostWoning / mnd) + ' per maand</b> aan ' + wat + '. Zelf huren kost ' + eur0(huurAlt) + ' per maand. <b>Voor jou scheelt dat ' + eur0(huurPeriode - kostWoning) + ' ' + periode + '</b>. Laat ook de kosten in je vennootschap nakijken.' + energieZin;
+    else advies = zonder + 'ongeveer <b>' + eur0(kostWoning / mnd) + ' per maand</b>, meer dan de ' + eur0(huurAlt) + ' huur die je anders betaalt. <b>Zelf huren is hier goedkoper.</b>' + energieZin;
   }
-  else advies = 'Gratis wonen kost je ongeveer <b>' + eur0(kost / 12) + ' per maand</b> aan ' + (leider ? 'belasting en bijdragen' : 'belasting') + '. Vergelijk dat met de huur van een gelijkaardige woning: is die hoger, dan win jij erbij.';
+  else advies = 'Gratis wonen kost je ongeveer <b>' + eur0(kost / mnd) + ' per maand</b> aan ' + wat + '. Vergelijk dat met de huur van een gelijkaardige woning: is die hoger, dan win jij erbij.';
   h += '<p class="advies">' + advies + '</p>';
 
   h += '<div class="kpis">' +
-    '<div class="kpi"><div class="k">Voordeel per maand</div><div class="v">' + eur0(vaa / 12) + '</div></div>' +
-    '<div class="kpi"><div class="k">' + (leider ? 'Belasting en bijdragen' : 'Belasting') + ' per jaar</div><div class="v">' + eur0(kost) + '</div></div>' +
-    '<div class="kpi"><div class="k">Wat het je kost per maand</div><div class="v">' + eur0(kost / 12) + '</div></div>' +
+    '<div class="kpi"><div class="k">Voordeel per maand</div><div class="v">' + eur0(vaa / mnd) + '</div></div>' +
+    '<div class="kpi"><div class="k">' + (leider ? 'Belasting en bijdragen' : 'Belasting') + ' ' + periode + '</div><div class="v">' + eur0(kost) + '</div></div>' +
+    '<div class="kpi"><div class="k">Wat het je kost per maand</div><div class="v">' + eur0(kost / mnd) + '</div></div>' +
     '</div>';
 
-  /* regel van 20% */
+  /* regel van 20% (bedrijfsleiders samen of werknemers samen) en de minimumbezoldiging */
   var r20 = null;
-  if(leider && j.regel20 && w.loon > 0){
+  if(w.loon > 0){
     var andere = w.andere || 0, totVaa = vaa + andere, totBez = w.loon + totVaa;
     var aandeel = totVaa / totBez, ruimte = w.loon * CONFIG.vaaMax / (1 - CONFIG.vaaMax);
-    r20 = { andere: andere, totVaa: totVaa, totBez: totBez, aandeel: aandeel, ruimte: ruimte };
+    var over = Math.max(0, totVaa - ruimte);
+    r20 = { andere: andere, totVaa: totVaa, totBez: totBez, aandeel: aandeel, ruimte: ruimte, over: over, actief: j.regel20 };
+    if(leider && totBez < j.minBez) h += '<div class="note rood"><b>Je haalt de minimumbezoldiging niet.</b> Je totale bezoldiging is ' + eur0(totBez) + ', minder dan ' + eur0(j.minBez) + '. Dan betaalt je vennootschap 25% in plaats van 20% op haar eerste € 100.000 winst. Behalve als je bezoldiging minstens even hoog is als de belastbare winst van je vennootschap, of als ze in haar eerste vier boekjaren zit.</div>';
+    else if(leider) h += '<div class="tip">Je haalt de minimumbezoldiging van ' + eur0(j.minBez) + ': je totale bezoldiging is ' + eur0(totBez) + ', het voordeel van de woning meegeteld.</div>';
+  }
+  if(r20 && r20.actief && !leider){
+    if(aandeel > CONFIG.vaaMax) h += '<div class="note rood"><b>Let op de regel van 20%.</b> De voordelen zijn samen ' + eur0(totVaa) + ', of ' + pct(Math.round(aandeel*1000)/1000) + ' van de totale belastbare bezoldiging. Bij dit loon mogen ze hooguit ' + eur0(ruimte) + ' zijn. Je vennootschap betaalt dan een aparte heffing van 7,5% op het deel erboven: ongeveer ' + eur0(over * CONFIG.heffingWerknemer) + '.</div>';
+    else h += '<div class="tip">De voordelen blijven onder de regel van 20%: ze zijn ' + pct(Math.round(aandeel*1000)/1000) + ' van de totale belastbare bezoldiging. Bij dit loon mogen ze samen tot ' + eur0(ruimte) + ' gaan.</div>';
+  }
+  if(r20 && r20.actief && leider){
     if(aandeel > CONFIG.vaaMax) h += '<div class="note rood"><b>Let op de regel van 20%.</b> Je voordelen zijn samen ' + eur0(totVaa) + ', of ' + pct(Math.round(aandeel*1000)/1000) + ' van je totale bezoldiging. Daarmee verliest je vennootschap het verlaagd tarief van 20% en betaalt ze 25% op al haar winst. Met je loon van ' + eur0(w.loon) + ' mogen je voordelen samen hooguit ' + eur0(ruimte) + ' zijn.</div>';
     else h += '<div class="tip">Je blijft onder de regel van 20%: je voordelen zijn ' + pct(Math.round(aandeel*1000)/1000) + ' van je totale bezoldiging. Met je loon van ' + eur0(w.loon) + ' mogen ze samen tot ' + eur0(ruimte) + ' gaan.</div>';
   }
@@ -525,32 +573,36 @@ function bereken(){
     '<div class="r"><span>Kadastraal inkomen, niet geïndexeerd</span><b>' + eur(w.ki) + '</b></div>' +
     (deel < 1 ? '<div class="r"><span>Deel dat je privé gebruikt (' + pct(deel) + ')</span><b>' + eur(kiDeel) + '</b></div>' : '') +
     '<div class="r"><span>× indexeringscoëfficiënt ' + getal(j.kiIndex) + '</span><b>' + eur(kiGeind) + '</b></div>' +
-    (grond ? '<div class="r"><span>× 100/90 voor grond</span><b>' + eur(woning) + '</b></div>'
+    (grond ? '<div class="r"><span>× 100/90 voor grond</span><b>' + eur(woningJaar) + '</b></div>'
       : '<div class="r"><span>× 100/60 × 2</span><b>' + eur(kiGeind * CONFIG.breukGebouw * CONFIG.coefGebouw) + '</b></div>' +
-        (goed === 'gemeubeld' ? '<div class="r"><span>× 5/3 omdat de woning gemeubeld is</span><b>' + eur(woning) + '</b></div>' : '')) +
-    (verw ? '<div class="r"><span>Verwarming</span><b>' + eur(verw) + '</b></div>' : '') +
-    (elek ? '<div class="r"><span>Elektriciteit</span><b>' + eur(elek) + '</b></div>' : '') +
-    (bijdrJaar > 0 ? '<div class="r"><span>Wat je zelf terugbetaalt (' + eur(w.bijdrage) + ' × 12)</span><b>' + eur(-Math.min(bijdrJaar, bruto)) + '</b></div>' : '') +
-    '<div class="r tot"><span>Voordeel alle aard per jaar</span><b>' + eur(vaa) + '</b></div></div>';
-  h += '<div class="stappen"><div class="t">Wat het je kost per jaar</div>' +
-    (leider ? '<div class="r"><span>Forfaitaire beroepskosten (' + pct(CONFIG.beroepskosten) + ')</span><b>' + eur(-(vaa - na)) + '</b></div>' +
+        (goed === 'gemeubeld' ? '<div class="r"><span>× 5/3 omdat de woning gemeubeld is</span><b>' + eur(woningJaar) + '</b></div>' : '')) +
+    (mnd < 12 ? '<div class="r"><span>× ' + mnd + '/12 voor de maanden dat je er woont</span><b>' + eur(woning) + '</b></div>' : '') +
+    (verw ? '<div class="r"><span>Verwarming' + (mnd < 12 ? ' (' + mnd + '/12)' : '') + '</span><b>' + eur(verw) + '</b></div>' : '') +
+    (elek ? '<div class="r"><span>Elektriciteit' + (mnd < 12 ? ' (' + mnd + '/12)' : '') + '</span><b>' + eur(elek) + '</b></div>' : '') +
+    (bijdrJaar > 0 ? '<div class="r"><span>Wat je zelf terugbetaalt (' + eur(w.bijdrage) + ' × ' + mnd + ')</span><b>' + eur(-Math.min(bijdrJaar, bruto)) + '</b></div>' : '') +
+    '<div class="r tot"><span>Voordeel alle aard ' + periode + '</span><b>' + eur(vaa) + '</b></div></div>';
+  h += '<div class="stappen"><div class="t">Wat het je kost ' + periode + '</div>' +
+    (leider ? '<div class="r"><span>Forfaitaire beroepskosten (' + pct(CONFIG.beroepskosten) + (bkBeperkt ? ', beperkt door het maximum van ' + eur0(j.bkMax) : '') + ')</span><b>' + eur(-(vaa - na)) + '</b></div>' +
       '<div class="r"><span>Sociale bijdragen (' + pct(r) + ', ze zijn zelf aftrekbaar)</span><b>' + eur(soc) + '</b></div>' : '') +
     '<div class="r"><span>Belasting op ' + eur(Math.max(0, na - soc)) + ' (' + pct(Math.round(T*10000)/10000) + ' met gemeentebelasting)</span><b>' + eur(bel) + '</b></div>' +
     '<div class="r tot"><span>Samen</span><b>' + eur(kost) + '</b></div></div>';
-  if(r20) h += '<div class="stappen"><div class="t">De regel van 20%</div>' +
-    '<div class="r"><span>Brutoloon</span><b>' + eur(w.loon) + '</b></div>' +
+  if(r20) h += '<div class="stappen"><div class="t">De regel van 20%' + (leider ? ' en de minimumbezoldiging' : '') + '</div>' +
+    '<div class="r"><span>' + (leider ? 'Brutoloon' : 'Belastbaar loon') + '</span><b>' + eur(w.loon) + '</b></div>' +
     '<div class="r"><span>Voordeel woning en energie</span><b>' + eur(vaa) + '</b></div>' +
     '<div class="r"><span>Andere voordelen</span><b>' + eur(r20.andere) + '</b></div>' +
     '<div class="r tot"><span>Totale bezoldiging</span><b>' + eur(r20.totBez) + '</b></div>' +
     '<div class="r"><span>Voordelen samen, deel van je bezoldiging</span><b>' + pct(Math.round(r20.aandeel*1000)/1000) + '</b></div>' +
-    '<div class="r"><span>Maximum voordelen bij dit loon (loon × 20/80)</span><b>' + eur(r20.ruimte) + '</b></div></div>';
+    '<div class="r"><span>Maximum voordelen bij dit loon (loon × 20/80)</span><b>' + eur(r20.ruimte) + '</b></div>' +
+    (!leider && r20.over > 0 ? '<div class="r"><span>Heffing van 7,5% op ' + eur(r20.over) + ' boven de grens</span><b>' + eur(r20.over * CONFIG.heffingWerknemer) + '</b></div>' : '') +
+    (leider ? '<div class="r"><span>Minimumbezoldiging ' + j.jaar + '</span><b>' + eur(j.minBez) + '</b></div>' : '') + '</div>';
   h += '<div class="tip">De fiscus kijkt de kosten van een woning in je vennootschap streng na. Leg vooraf schriftelijk vast waarom je vennootschap je zo verloont, en bespreek het met je boekhouder.</div>';
   if(!leider) h += '<div class="tip">Voor de RSZ telt bij een werknemer meestal de echte waarde van de woning. Dat zit niet in deze berekening.</div>';
   h += '</details>';
 
   /* afdrukversie: je gegevens */
   h += '<div class="print-only stappen" style="margin-top:14px"><div class="t">Jouw gegevens</div>' +
-    '<div class="r"><span>Wie woont er gratis</span><b>' + (leider ? 'bedrijfsleider' : 'werknemer') + '</b></div>' +
+    '<div class="r"><span>Wie woont er gratis</span><b>' + (leider ? 'bedrijfsleider' : (keuze === 'kader' ? 'leidinggevende werknemer' : 'werknemer')) + '</b></div>' +
+    (mnd < 12 ? '<div class="r"><span>Aantal maanden</span><b>' + mnd + '</b></div>' : '') +
     '<div class="r"><span>Wat</span><b>' + esc($('goed').options[$('goed').selectedIndex].text) + '</b></div>' +
     '<div class="r"><span>Kadastraal inkomen (niet geïndexeerd)</span><b>' + eur(w.ki) + '</b></div>' +
     '<div class="r"><span>Deel privé</span><b>' + pct(deel) + '</b></div>' +
@@ -579,7 +631,7 @@ function formatteer(id){
 function vulVoorbeeld(){
   var v = CONFIG.voorbeeld;
   document.querySelector('input[name=wie][value="' + v.wie + '"]').checked = true;
-  ['goed','ki','deel','bijdrage','huurAlt','tar','gem','soc','loon','andere'].forEach(function(id){ $(id).value = v[id]; });
+  ['goed','ki','deel','maanden','bijdrage','huurAlt','tar','gem','soc','loon','andere'].forEach(function(id){ $(id).value = v[id]; });
   $('verw').checked = v.verw; $('elek').checked = v.elek;
   bereken();
   $('out').scrollIntoView({behavior:'smooth', block:'start'});
@@ -587,8 +639,8 @@ function vulVoorbeeld(){
 function wisAlles(){
   ['ki','bijdrage','huurAlt','loon','andere'].forEach(function(id){ $(id).value = ''; });
   document.querySelector('input[name=wie][value="leider"]').checked = true;
-  $('goed').value = 'woning'; $('deel').value = '100'; $('verw').checked = false; $('elek').checked = false;
-  $('tar').value = '0.5'; $('gem').value = '7'; $('soc').value = '0.205';
+  $('goed').value = 'woning'; $('deel').value = '100'; $('maanden').value = '12'; $('verw').checked = false; $('elek').checked = false;
+  $('tar').value = '0.45'; $('gem').value = '7,2'; $('soc').value = '0.205';
   bereken();
   $('ki').focus();
 }
