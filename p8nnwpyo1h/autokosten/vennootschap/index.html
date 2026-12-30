@@ -350,7 +350,7 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
       <li>Rij je met de wagen van je vennootschap ook privé, dan krijg je een <b>voordeel alle aard</b>. Jij betaalt daar personenbelasting op, alsof je vennootschap je wat extra loon gaf.</li>
       <li>Je vennootschap betaalt er ook iets op: <b>17% van je voordeel alle aard</b> is een verworpen uitgave. Betaalt ze ook je privé brandstof of laden, dan is het <b>40%</b>.</li>
       <li>Een <b>verworpen uitgave</b> is een kost die je vennootschap wel betaalt, maar die ze niet van haar winst mag aftrekken. Ze betaalt er dus vennootschapsbelasting op.</li>
-      <li>Je voordeel alle aard is de cataloguswaarde × een CO2 percentage × 6/7 × een percentage voor de ouderdom van de wagen. Een elektrische wagen telt aan 4%, en het minimum is € 1.690 per jaar in 2026 (€ 1.650 in 2025).</li>
+      <li>Je voordeel alle aard is de cataloguswaarde × een CO2 percentage × 6/7 × een percentage voor de ouderdom van de wagen. Een elektrische wagen telt aan 4%, en het minimum is € 1.690 per jaar in 2026 (€ 1.650 in 2025). In 2027 daalt de referentie-uitstoot naar 66 g/km voor benzine en 55 g/km voor diesel, waardoor het voordeel voor een wagen met uitstoot stijgt. Het minimum voor 2027 wordt naar verwachting € 1.750.</li>
       <li data-wagen hidden>Wat jij zelf betaalt op je voordeel alle aard en of je onder de 20% regel voor het verlaagd tarief blijft, zie je in de calculator <a href="../../wagen/">Wagen kopen, leasen of renten</a>.</li>
     </ul>
   </details>
@@ -399,11 +399,14 @@ h1,h2,h3,.big,.vraag p{font-family:'Glitz','Outfit',system-ui,sans-serif !import
    - Voordeel alle aard 2026: referentie 70 g (benzine) en 58 g (diesel), minimum € 1.690, 4% voor elektrisch:
      https://www.securex.be/nl/lex4you/werkgever/nieuws/bedrijfswagens-en-referentie-co2-uitstoot-voor-2026
      https://www.ayvens.com/nl-be/leasen/fiscaliteit/
+   - Voordeel alle aard 2027: referentie 66 g (benzine, LPG, aardgas) en 55 g (diesel), FOD Financiën 22 december 2026 (KB volgt):
+     https://fin.belgium.be/nl/news/voordeel-van-alle-aard-referentie-co2-uitstoot-voor-2027
+     Minimum 2027 € 1.750: berekend door Practicali (23 december 2026) en Fleet.be, nog niet officieel. Te bevestigen in februari 2027.
    - Btw op personenwagens maximaal 50% aftrekbaar (art. 45 § 2 WBTW): https://www.practicali.be/blog/dubbele-aftrekbeperking-autokosten-in-de-btw
    Niet officieel bevestigd op fin.belgium.be: de site toont een controlevraag aan Claude. Alles is nagekeken bij minstens twee vakbronnen.
    ================================================================== */
 var CONFIG = {
-  gecontroleerd: '18 november 2026',
+  gecontroleerd: '30 december 2026',
   eersteJaar: 2025, laatsteJaar: 2031,
   btw: 0.21, btwMax: 0.50,
   aftrek: {
@@ -418,7 +421,7 @@ var CONFIG = {
     rente: 1
   },
   /* voordeel alle aard per inkomstenjaar; ontbreekt een jaar, dan rekent de calculator met het laatst gekende jaar */
-  vaa: { 2025: { benzine: 71, diesel: 59, min: 1650 }, 2026: { benzine: 70, diesel: 58, min: 1690 } },
+  vaa: { 2025: { benzine: 71, diesel: 59, min: 1650 }, 2026: { benzine: 70, diesel: 58, min: 1690 }, 2027: { benzine: 66, diesel: 55, min: 1750 } },
   vaaPct: { basis: 5.5, perGram: 0.1, min: 4, max: 18 },
   ouderdom: [1, 0.94, 0.88, 0.82, 0.76, 0.70],
   vuZonder: 0.17, vuMet: 0.40,
